@@ -1074,3 +1074,154 @@ section{ padding: 80px 0; }
 .shop-orders{ list-style:none; margin:14px 0 0; padding:0; display:grid; gap:8px; }
 .shop-orders button{ width:100%; text-align:left; display:flex; justify-content:space-between; gap:12px; padding:12px 14px; border:1px solid var(--line-soft); border-radius:4px; background:#fff; cursor:pointer; font:0.92rem 'Inter',sans-serif; color:var(--ink); }
 .shop-orders button:hover{ border-color:var(--teal-deep); }
+
+/* =====================================================================
+   ACTUALIZACIÓN VISUAL (v2): más atmósfera, tienda integrada al estilo
+   oscuro/teal del sitio, secciones claras con más textura.
+   ===================================================================== */
+
+/* --- Hero: resplandor teal detrás de la red --- */
+.hero{ position:relative; isolation:isolate; }
+.hero::before{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(60% 70% at 78% 40%, rgba(53,224,207,.16), transparent 70%),
+    radial-gradient(40% 50% at 10% 90%, rgba(20,167,154,.12), transparent 70%);
+}
+
+/* --- Secciones claras: textura sutil + borde superior de luz --- */
+.light{
+  position:relative;
+  background:
+    radial-gradient(900px 380px at 100% 0%, rgba(53,224,207,.12), transparent 70%),
+    radial-gradient(700px 320px at 0% 100%, rgba(20,167,154,.08), transparent 70%),
+    linear-gradient(rgba(7,18,38,.035) 1px, transparent 1px) 0 0/44px 44px,
+    linear-gradient(90deg, rgba(7,18,38,.035) 1px, transparent 1px) 0 0/44px 44px,
+    var(--paper);
+}
+.light::before{
+  content:""; position:absolute; left:0; right:0; top:0; height:3px;
+  background: linear-gradient(90deg, transparent, var(--teal) 30%, var(--teal-deep) 70%, transparent);
+  opacity:.8;
+}
+.light .section-head h2{ letter-spacing:-.01em; }
+
+/* --- Servicios: 4 columnas (8 tarjetas completas), tarjetas con vida --- */
+.services-grid{
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px; background: none; border: none;
+}
+@media(max-width: 1100px){ .services-grid{ grid-template-columns: repeat(2,1fr); } }
+@media(max-width: 620px){ .services-grid{ grid-template-columns: 1fr; } }
+.service-card{
+  position:relative; overflow:hidden;
+  background:#fff; border:1px solid var(--line-soft); border-radius:12px;
+  padding: 28px 24px; min-height: 230px;
+  box-shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 12px 28px -18px rgba(7,18,38,.28);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.service-card::after{
+  content:""; position:absolute; left:0; top:0; height:3px; width:100%;
+  background: linear-gradient(90deg, var(--teal), var(--teal-deep));
+  transform: scaleX(0); transform-origin:left; transition: transform .35s ease;
+}
+.service-card:hover{ transform: translateY(-4px); border-color: rgba(20,167,154,.45); box-shadow: 0 22px 40px -20px rgba(7,18,38,.35); }
+.service-card:hover::after{ transform: scaleX(1); }
+.service-card .icon{
+  width:52px; height:52px; border-radius:14px;
+  background: linear-gradient(145deg, var(--bg-soft), var(--bg-deep));
+  box-shadow: 0 0 0 1px rgba(53,224,207,.25), 0 8px 18px -6px rgba(53,224,207,.45);
+}
+.service-card .icon svg{ width:24px; height:24px; }
+
+/* --- Pasos de proceso / tarjetas oscuras con brillo --- */
+.process{
+  background:
+    radial-gradient(700px 300px at 15% 0%, rgba(53,224,207,.10), transparent 70%),
+    var(--bg-soft);
+}
+
+/* --- TIENDA: sección oscura, protagonista --- */
+.light.shop{
+  color: var(--paper);
+  padding: 100px 0 96px;
+  background:
+    radial-gradient(800px 420px at 85% -5%, rgba(53,224,207,.22), transparent 70%),
+    radial-gradient(700px 380px at 0% 100%, rgba(20,167,154,.16), transparent 70%),
+    linear-gradient(rgba(53,224,207,.05) 1px, transparent 1px) 0 0/48px 48px,
+    linear-gradient(90deg, rgba(53,224,207,.05) 1px, transparent 1px) 0 0/48px 48px,
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+}
+.light.shop .eyebrow{ color: var(--teal); }
+.light.shop .section-head{ max-width: 760px; }
+.light.shop .section-head h2{
+  color:#fff; font-size: clamp(2rem, 3.8vw, 3rem); line-height:1.1;
+}
+.light.shop .section-head p{ color: var(--muted); }
+
+.shop-barbtn{
+  background: rgba(255,255,255,.06); color: var(--paper);
+  border:1px solid rgba(53,224,207,.35); border-radius:999px;
+  padding: 10px 20px; backdrop-filter: blur(6px);
+  transition: background .2s, color .2s, box-shadow .2s;
+}
+.shop-barbtn:hover{ background: var(--teal); color: var(--bg-deep); box-shadow: 0 0 24px rgba(53,224,207,.45); }
+.shop-chip{
+  background: rgba(255,255,255,.05); color: var(--muted);
+  border:1px solid rgba(255,255,255,.14); border-radius:999px;
+}
+.shop-chip:hover{ border-color: var(--teal); color:#fff; }
+.shop-chip[aria-pressed="true"]{ background: var(--teal); color: var(--bg-deep); border-color: var(--teal); box-shadow: 0 0 18px rgba(53,224,207,.35); }
+.shop-tools input[type="search"]{
+  background: rgba(255,255,255,.06); color:#fff; border:1px solid rgba(255,255,255,.16); border-radius:999px;
+}
+.shop-tools input[type="search"]::placeholder{ color: var(--muted); }
+.shop-tools input[type="search"]:focus{ outline-color: var(--teal); }
+
+.shop-grid{ gap: 22px; }
+.shop-card{
+  background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.025));
+  border:1px solid rgba(255,255,255,.12); border-radius:14px; overflow:hidden;
+  box-shadow: 0 20px 40px -26px rgba(0,0,0,.8);
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.shop-card:hover{
+  transform: translateY(-6px); border-color: var(--teal);
+  box-shadow: 0 0 0 1px rgba(53,224,207,.35), 0 26px 50px -22px rgba(53,224,207,.35);
+}
+.shop-img{ background: radial-gradient(circle at 50% 40%, rgba(53,224,207,.18), rgba(5,13,28,.6)); }
+.shop-img img{ transition: transform .5s ease; }
+.shop-card:hover .shop-img img{ transform: scale(1.06); }
+.shop-img svg{ stroke: var(--teal); }
+.shop-info{ padding: 16px 18px 18px; gap:5px; }
+.shop-cat{ color: var(--teal); }
+.shop-name{ color:#fff; }
+.shop-brand{ color: var(--muted); }
+.shop-price{ color: var(--teal); font-size:1.3rem; }
+.shop-status{ color: var(--muted); }
+.shop-note{ color: var(--muted); }
+
+/* Skeleton/estado de carga más cuidado */
+.shop-status:not(:empty){
+  padding: 28px; border:1px dashed rgba(53,224,207,.3); border-radius:12px; background: rgba(255,255,255,.03);
+}
+
+/* Diálogos de tienda: borde teal y fondo con más presencia */
+.shop-dialog{ border-radius:16px; box-shadow: 0 0 0 1px rgba(53,224,207,.4), 0 40px 90px -20px rgba(0,0,0,.7); }
+.shop-gallery-main{ border-radius:12px; background: linear-gradient(145deg, var(--card), #fff); }
+
+/* --- Alcance y elegirnos: más brillo --- */
+.scale-section{
+  background:
+    radial-gradient(800px 360px at 90% 0%, rgba(53,224,207,.12), transparent 70%),
+    var(--bg-soft);
+}
+#elegirnos .why-card, #elegirnos [class*="card"]{ border-radius:12px; transition: border-color .25s, transform .25s; }
+#elegirnos [class*="card"]:hover{ border-color: rgba(53,224,207,.5); transform: translateY(-3px); }
+
+/* Botones primarios con resplandor */
+.btn.primary, .btn-primary{ box-shadow: 0 10px 30px -10px rgba(53,224,207,.6); }
+
+@media (prefers-reduced-motion: reduce){
+  .service-card, .shop-card, .shop-img img, .service-card::after{ transition:none; }
+}
