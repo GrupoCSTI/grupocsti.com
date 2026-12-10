@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Grupo Conecta Sistemas TI — Infraestructura, software y despliegue de hardware</title>
-<meta name="description" content="Infraestructura TI, desarrollo de software y despliegue de hardware para Empresas, PyMEs y Negocios Locales a nivel nacional.">
+<meta name="description" content="Infraestructura TI, signage digital, desarrollo de software y despliegue de hardware para Empresas, PyMEs y Negocios Locales a nivel nacional.">
 
 <!-- Favicon con tu logo vectorizado para la pestaña del navegador -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'><circle cx='20' cy='20' r='4.5' fill='%2335E0CF'/><circle cx='20' cy='6' r='3' fill='%23ffffff'/><circle cx='32' cy='13' r='3' fill='%23ffffff'/><circle cx='32' cy='27' r='3' fill='%23ffffff'/><circle cx='20' cy='34' r='3' fill='%23ffffff'/><circle cx='8' cy='27' r='3' fill='%23ffffff'/><circle cx='8' cy='13' r='3' fill='%23ffffff'/><g stroke='%2335E0CF' stroke-width='1.4' opacity='0.7'><line x1='20' y1='20' x2='20' y2='6'/><line x1='20' y1='20' x2='32' y2='13'/><line x1='20' y1='20' x2='32' y2='27'/><line x1='20' y1='20' x2='20' y2='34'/><line x1='20' y1='20' x2='8' y2='27'/><line x1='20' y1='20' x2='8' y2='13'/></g></svg>">
@@ -45,7 +45,8 @@
       <a href="#nosotros" data-nav>Quiénes somos</a>
       <a href="#proceso" data-nav>Proceso</a>
       <a href="#servicios" data-nav>Servicios</a>
-      <a href="#tienda" data-nav>Tienda</a>
+      <a href="#signage" data-nav>Signage</a>
+      <a href="tienda.html">Tienda</a>
       <a href="#alcance" data-nav>Alcance</a>
       <a href="#elegirnos" data-nav>Por qué elegirnos</a>
       <button class="btn nav-cta open-contact-modal">Contactar</button>
@@ -379,36 +380,56 @@
 </section>
 
 <!-- Sección: Adaptabilidad y Alcance -->
-<!-- Tienda de tecnologías de la información (catálogo desde el servidor local; ver assets/js/tienda.js) -->
-<section class="light shop" id="tienda">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Tienda</span>
-      <h2>Equipo y accesorios de tecnologías de la información</h2>
-      <p>Productos disponibles para entrega o instalación. Elige uno y confirma existencia y precio final directo por WhatsApp.</p>
+
+<section class="signage" id="signage">
+  <div class="wrap sig-grid">
+    <div class="sig-copy reveal">
+      <span class="eyebrow">Signage digital</span>
+      <h2>Pantallas que comunican por tu negocio, todo el día</h2>
+      <p>Diseñamos, instalamos y damos soporte a sistemas de señalización digital para tiendas, oficinas, restaurantes y cadenas con varias sucursales: desde una pantalla de menú hasta un videowall.</p>
+      <ul class="sig-list">
+        <li><strong>Diseño de la solución</strong><span>Levantamiento del sitio, tamaño y ubicación de pantallas, y contenido por sucursal.</span></li>
+        <li><strong>Suministro e instalación</strong><span>Pantallas, reproductores, soportes, cableado y montaje en pared, techo o piso.</span></li>
+        <li><strong>Configuración y contenido</strong><span>Plataforma de gestión, horarios, listas de reproducción y actualización remota.</span></li>
+        <li><strong>Soporte y mantenimiento</strong><span>Monitoreo, soporte de 1er y 2do nivel, y visitas a sitio cuando se necesiten.</span></li>
+      </ul>
+      <div class="sig-actions">
+        <button class="btn open-contact-modal">Cotizar signage</button>
+        <a class="btn ghost" href="#servicios">Ver todos los servicios</a>
+      </div>
     </div>
-    <div class="shop-bar" id="shopBar" hidden>
-      <button class="shop-barbtn" id="shopCartBtn" type="button" hidden>Carrito <span class="shop-count" id="shopCartN">0</span></button>
-      <button class="shop-barbtn" id="shopTrackBtn" type="button" hidden>Mis pedidos</button>
+    <div class="sig-visual reveal" aria-hidden="true">
+      <div class="sig-wall">
+        <div class="sig-screen s1"><span class="sig-tag">Promoción</span><b>2×1</b><i></i></div>
+        <div class="sig-screen s2"><span class="sig-tag">Menú</span><em></em><em></em><em></em></div>
+        <div class="sig-screen s3"><span class="sig-tag">Bienvenida</span><b>Hola</b></div>
+        <div class="sig-screen s4"><span class="sig-tag">Avisos</span><em></em><em></em></div>
+        <div class="sig-screen s5"><span class="sig-tag">Ofertas</span><b>-30%</b><i></i></div>
+        <div class="sig-screen s6"><span class="sig-tag">Turnos</span><b>A-12</b></div>
+      </div>
+      <div class="sig-status"><span class="sig-dot"></span> 6 pantallas en línea · contenido sincronizado</div>
     </div>
-    <div class="shop-tools" id="shopTools" hidden>
-      <div class="shop-chips" id="shopCats" role="group" aria-label="Categorías"></div>
-      <input type="search" id="shopSearch" placeholder="Buscar producto, marca o SKU" aria-label="Buscar producto">
-    </div>
-    <div class="shop-grid" id="shopGrid" aria-live="polite"></div>
-    <p class="shop-status" id="shopStatus">Cargando catálogo…</p>
   </div>
 </section>
 
-<dialog class="shop-dialog shop-order" id="shopOrderDialog" aria-label="Pedido">
-  <button class="shop-dlg-close" id="shopOrderClose" aria-label="Cerrar">&times;</button>
-  <div class="shop-order-body" id="shopOrderBody"></div>
-</dialog>
-
-<dialog class="shop-dialog" id="shopDialog" aria-labelledby="shopDlgTitle">
-  <button class="shop-dlg-close" id="shopDlgClose" aria-label="Cerrar">&times;</button>
-  <div class="shop-dlg-body" id="shopDlgBody"></div>
-</dialog>
+<section class="shop-teaser" id="tienda">
+  <div class="wrap">
+    <div class="shop-teaser-in reveal">
+      <div>
+        <span class="eyebrow">Tienda</span>
+        <h2>Equipo y accesorios de TI, listos para tu negocio</h2>
+        <p>Redes, cámaras, cómputo y energía. Revisa el catálogo, arma tu pedido y sigue su estatus en línea.</p>
+        <a class="btn" href="tienda.html">Entrar a la tienda</a>
+      </div>
+      <ul class="shop-teaser-cats">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 14v-3M12 14V8M17 14v-3"/></svg>Redes</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 8h11a2 2 0 012 2v5H4z"/><path d="M17 11l4-2v7l-4-2"/></svg>Cámaras</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></svg>Cómputo</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>Energía</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <section class="scale-section" id="alcance">
   <div class="wrap">
@@ -494,6 +515,16 @@
 </section>
 
 <!-- Footer Ampliado -->
+<section class="cta-band">
+  <div class="wrap">
+    <div class="cta-in reveal">
+      <h2>¿Tienes un proyecto en mente?</h2>
+      <p>Cuéntanos qué necesitas: red, punto de venta, cámaras, signage o software. Te respondemos con una propuesta clara.</p>
+      <button class="btn open-contact-modal">Hablar con nosotros</button>
+    </div>
+  </div>
+</section>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
@@ -529,7 +560,8 @@
           <li><a href="#tablero">Tablero Multisucursal</a></li>
           <li><a href="#servicios">Servicios TI</a></li>
           <li><a href="#pos">Sistemas Punto de Venta</a></li>
-          <li><a href="#tienda">Tienda de Tecnología</a></li>
+          <li><a href="#signage">Signage Digital</a></li>
+          <li><a href="tienda.html">Tienda de Tecnología</a></li>
           <li><a href="#alcance">Alcance y Escala</a></li>
         </ul>
       </div>
@@ -541,6 +573,7 @@
           <li><a href="#servicios">Cableado Estructurado</a></li>
           <li><a href="#servicios">Desarrollo de Software</a></li>
           <li><a href="#servicios">Cámaras de Seguridad</a></li>
+          <li><a href="#signage">Signage Digital</a></li>
           <li><a href="#servicios">Mesa de Ayuda y Soporte</a></li>
         </ul>
       </div>
@@ -656,7 +689,7 @@
 
 <script src="assets/js/config.js"></script>
 <script src="assets/js/main.js"></script>
-<script src="assets/js/tienda.js"></script>
+<script>if(/^#pedido=[a-f0-9]{32}$/.test(location.hash))location.replace("tienda.html"+location.hash);</script>
 
 </body>
 </html>

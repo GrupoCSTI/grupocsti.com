@@ -30,3 +30,7 @@ pon en `assets/js/config.js` la dirección pública https de ese servidor en `ti
   3. **ngrok** con dominio estático gratuito: funciona (la página ya manda el encabezado para saltar su aviso), pero el plan gratis tiene límites.
 - Si la PC está apagada la página sigue en línea; el catálogo sale del último respaldo y el carrito se desactiva (se ofrece WhatsApp).
 - Este repositorio es **público**: nunca subas `.env`, contraseñas ni datos bancarios (los de pago viven en la base de tu PC).
+
+## Páginas
+- `index.html`: página principal (incluye sección de Signage digital y un acceso a la tienda).
+- `tienda.html`: tienda independiente (catálogo, carrito, pedidos). Los enlaces de seguimiento `#pedido=…` apuntan aquí; si alguien abre uno en `index.html`, se redirige solo.
