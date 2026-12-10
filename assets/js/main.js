@@ -636,3 +636,15 @@ if(board){
     setInterval(tick, 1800);
   }
 }
+
+/* Galería de pantallas del sistema POS */
+(function(){
+  var tabs = document.getElementById('posTabs'), img = document.getElementById('posImg'), link = document.getElementById('posImgLink');
+  if (!tabs || !img) return;
+  tabs.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-img]'); if (!b) return;
+    tabs.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+    var src = 'assets/img/pos-' + b.dataset.img + '.jpg';
+    img.src = src; img.alt = b.dataset.alt || ''; if (link) link.href = src;
+  });
+})();
