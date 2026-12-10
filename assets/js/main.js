@@ -648,3 +648,15 @@ if(board){
     img.src = src; img.alt = b.dataset.alt || ''; if (link) link.href = src;
   });
 })();
+
+/* Galería de signage con ampliación */
+(function(){
+  var g = document.querySelector('.sig-gallery'), lb = document.getElementById('sigLightbox');
+  if (!g || !lb || !lb.showModal) return;
+  var im = lb.querySelector('img'), cap = lb.querySelector('p');
+  g.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-full]'); if (!b) return;
+    im.src = b.dataset.full; im.alt = b.dataset.cap || ''; cap.textContent = b.dataset.cap || ''; lb.showModal();
+  });
+  lb.addEventListener('click', function(e){ if (e.target === lb || e.target.closest('.sig-lb-close')) lb.close(); });
+})();

@@ -1392,3 +1392,29 @@ nav a.active{ color:#fff; }
 .pos-ideal2 p{ grid-column: 1 / -1; margin:6px 0 0; color: var(--muted); font-size:.92rem; }
 @media(max-width: 980px){ .pos-demo{ grid-template-columns:1fr; } .pos-feats{ grid-template-columns:1fr 1fr; } }
 @media(max-width: 600px){ .pos-feats{ grid-template-columns:1fr; } .pos-ideal2{ grid-template-columns:1fr; } }
+
+/* --- Signage v2: servicios + galería de proyectos --- */
+.signage .section-head{ max-width: 760px; }
+.signage .section-head h2{ color:#fff; font-size: clamp(1.9rem, 3.4vw, 2.7rem); line-height:1.12; }
+.signage .section-head p{ color: var(--muted); }
+.sig-svcs{ display:grid; grid-template-columns: repeat(4,1fr); gap:16px; margin-bottom: 40px; }
+.sig-svc{ padding:24px 22px; border-radius:14px; background: rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.12); transition: border-color .25s, transform .25s; }
+.sig-svc:hover{ border-color: var(--teal); transform: translateY(-3px); }
+.sig-svc svg{ width:30px; height:30px; stroke: var(--teal); margin-bottom:14px; display:block; }
+.sig-svc h3{ color:#fff; font-size:1.1rem; margin:0 0 6px; }
+.sig-svc p{ margin:0; color: var(--muted); font-size:.9rem; line-height:1.55; }
+.sig-gallery{ column-count:3; column-gap:16px; }
+.sig-photo{ break-inside:avoid; margin:0 0 16px; position:relative; border-radius:12px; overflow:hidden; background:#06101f; border:1px solid rgba(255,255,255,.12); }
+.sig-photo button{ display:block; width:100%; padding:0; border:0; background:none; cursor:zoom-in; }
+.sig-photo img{ display:block; width:100%; height:auto; transition: transform .5s ease; }
+.sig-photo:hover img{ transform: scale(1.04); }
+.sig-photo figcaption{ position:absolute; left:0; right:0; bottom:0; padding:28px 14px 12px; font-size:.82rem; color:#fff; background: linear-gradient(transparent, rgba(3,9,20,.85)); pointer-events:none; }
+.sig-photo button:focus-visible{ outline:2px solid var(--teal); outline-offset:-2px; }
+.signage .sig-actions{ margin-top: 32px; }
+.sig-lightbox{ border:0; padding:0; background:transparent; max-width:min(92vw,1100px); max-height:92vh; overflow:visible; }
+.sig-lightbox::backdrop{ background: rgba(3,9,20,.88); }
+.sig-lightbox img{ display:block; max-width:100%; max-height:80vh; margin:0 auto; border-radius:10px; }
+.sig-lightbox p{ text-align:center; color:#fff; margin:10px 0 0; }
+.sig-lb-close{ position:absolute; right:-6px; top:-44px; width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,.4); background: rgba(255,255,255,.1); color:#fff; font-size:1.4rem; cursor:pointer; }
+@media(max-width: 980px){ .sig-svcs{ grid-template-columns:1fr 1fr; } .sig-gallery{ column-count:2; } }
+@media(max-width: 560px){ .sig-svcs{ grid-template-columns:1fr; } .sig-gallery{ column-count:1; } }
