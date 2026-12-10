@@ -1418,3 +1418,47 @@ nav a.active{ color:#fff; }
 .sig-lb-close{ position:absolute; right:-6px; top:-44px; width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,.4); background: rgba(255,255,255,.1); color:#fff; font-size:1.4rem; cursor:pointer; }
 @media(max-width: 980px){ .sig-svcs{ grid-template-columns:1fr 1fr; } .sig-gallery{ column-count:2; } }
 @media(max-width: 560px){ .sig-svcs{ grid-template-columns:1fr; } .sig-gallery{ column-count:1; } }
+
+/* --- v4: franja de líneas, sectores, preguntas frecuentes --- */
+.lines-strip{ position:relative; z-index:2; margin-top:-36px; padding-bottom: 12px; }
+.lines-strip ul{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(5,1fr); border-radius:16px; overflow:hidden; border:1px solid rgba(53,224,207,.3); background: linear-gradient(180deg, rgba(14,32,64,.92), rgba(5,13,28,.95)); backdrop-filter: blur(10px); box-shadow: 0 30px 60px -30px rgba(0,0,0,.7); }
+.lines-strip li + li{ border-left:1px solid rgba(255,255,255,.08); }
+.lines-strip a{ display:grid; gap:4px; padding:22px 20px; text-decoration:none; color:#fff; transition: background .25s; }
+.lines-strip a:hover{ background: rgba(53,224,207,.1); }
+.lines-strip svg{ width:26px; height:26px; stroke: var(--teal); margin-bottom:6px; }
+.lines-strip b{ font-size:.98rem; }
+.lines-strip span{ font-size:.8rem; color: var(--muted); line-height:1.4; }
+@media(max-width: 1000px){ .lines-strip ul{ grid-template-columns: repeat(2,1fr); } .lines-strip li{ border-top:1px solid rgba(255,255,255,.08); } .lines-strip li:nth-child(odd){ border-left:0; } .lines-strip li:last-child{ grid-column:1 / -1; } }
+@media(max-width: 520px){ .lines-strip ul{ grid-template-columns:1fr; } .lines-strip li{ border-left:0 !important; } }
+
+.sectors{ padding: 90px 0; background: linear-gradient(180deg, var(--bg-deep), var(--bg)); }
+.sectors .eyebrow{ color: var(--teal); } .sectors h2{ color:#fff; }
+.sectors-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+.sector{ position:relative; border-radius:14px; overflow:hidden; min-height:340px; display:flex; align-items:flex-end; border:1px solid rgba(255,255,255,.12); }
+.sector img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform .6s ease; }
+.sector:hover img{ transform: scale(1.06); }
+.sector::after{ content:""; position:absolute; inset:0; background: linear-gradient(180deg, rgba(5,13,28,.1) 20%, rgba(5,13,28,.92) 90%); }
+.sector div{ position:relative; z-index:1; padding:20px; }
+.sector h3{ color:#fff; font-size:1.1rem; margin:0 0 6px; }
+.sector p{ margin:0; color: var(--paper); font-size:.86rem; line-height:1.5; opacity:.85; }
+@media(max-width: 980px){ .sectors-grid{ grid-template-columns:1fr 1fr; } }
+@media(max-width: 560px){ .sectors-grid{ grid-template-columns:1fr; } .sector{ min-height:260px; } }
+
+.faq{ padding: 90px 0; background: radial-gradient(700px 320px at 100% 0%, rgba(53,224,207,.12), transparent 70%), var(--bg-soft); }
+.faq-grid{ display:grid; grid-template-columns: .8fr 1.2fr; gap:56px; align-items:start; }
+.faq h2{ color:#fff; font-size: clamp(1.8rem,3.2vw,2.5rem); line-height:1.12; margin:10px 0 14px; }
+.faq .eyebrow{ color: var(--teal); }
+.faq p{ color: var(--muted); line-height:1.6; }
+.faq-grid > div:first-child .btn{ margin-top:10px; }
+.faq-list{ display:grid; gap:10px; }
+.faq-list details{ border:1px solid rgba(255,255,255,.14); border-radius:12px; background: rgba(255,255,255,.04); transition: border-color .2s, background .2s; }
+.faq-list details[open]{ border-color: rgba(53,224,207,.5); background: rgba(53,224,207,.06); }
+.faq-list summary{ cursor:pointer; list-style:none; padding:18px 52px 18px 20px; color:#fff; font-weight:600; position:relative; }
+.faq-list summary::-webkit-details-marker{ display:none; }
+.faq-list summary::after{ content:"+"; position:absolute; right:20px; top:50%; transform:translateY(-50%); color: var(--teal); font-size:1.4rem; }
+.faq-list details[open] summary::after{ content:"\2212"; }
+.faq-list summary:focus-visible{ outline:2px solid var(--teal); outline-offset:2px; border-radius:12px; }
+.faq-list details p{ margin:0; padding:0 20px 18px; }
+@media(max-width: 900px){ .faq-grid{ grid-template-columns:1fr; gap:28px; } }
+.cta-btns{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+.cta-in .cta-btns .btn + .btn{ background:transparent; color: var(--bg-deep); }
