@@ -1462,3 +1462,46 @@ nav a.active{ color:#fff; }
 @media(max-width: 900px){ .faq-grid{ grid-template-columns:1fr; gap:28px; } }
 .cta-btns{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
 .cta-in .cta-btns .btn + .btn{ background:transparent; color: var(--bg-deep); }
+
+/* =====================================================================
+   v5: estilo corporativo / institucional
+   (portada a pantalla completa con fotos, tipografía grande, botones
+   y menú en mayúsculas, títulos con filete)
+   ===================================================================== */
+.hero{ min-height: min(88vh, 820px); display:flex; align-items:center; padding: 110px 0 120px; }
+.hero > .wrap{ position:relative; z-index:1; width:100%; }
+.hero-bg{ position:absolute; inset:0; z-index:-2; overflow:hidden; background: var(--bg-deep); }
+.hero-bg img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; animation: heroFade 24s infinite; transform: scale(1.04); }
+.hero-bg img:nth-child(2){ animation-delay:6s; } .hero-bg img:nth-child(3){ animation-delay:12s; } .hero-bg img:nth-child(4){ animation-delay:18s; }
+@keyframes heroFade{ 0%{opacity:0; transform:scale(1.04);} 6%{opacity:1;} 25%{opacity:1;} 31%{opacity:0;} 100%{opacity:0; transform:scale(1.12);} }
+.hero-bg::after{ content:""; position:absolute; inset:0; background:
+  linear-gradient(90deg, rgba(5,13,28,.94) 0%, rgba(5,13,28,.78) 45%, rgba(5,13,28,.5) 100%),
+  linear-gradient(180deg, rgba(5,13,28,.5), rgba(5,13,28,.1) 40%, rgba(8,20,40,.95) 100%); }
+.hero::before{ z-index:-1; }
+.hero h1{ font-size: clamp(2.3rem, 4.6vw, 3.8rem); line-height:1.06; font-weight:600; letter-spacing:-.015em; }
+.hero p.lead{ font-size:1.15rem; color: #c3d2e6; max-width: 50ch; }
+.hero .eyebrow{ display:inline-block; padding:6px 12px; border-left:3px solid var(--teal); background: rgba(53,224,207,.08); }
+.network{ max-width: 420px; opacity:.95; }
+@media(max-width: 900px){ .hero{ min-height:auto; padding: 80px 0 110px; } .network{ display:none; } }
+@media (prefers-reduced-motion: reduce){ .hero-bg img{ animation:none; } .hero-bg img:first-child{ opacity:1; } }
+
+/* Botones y menú institucionales */
+.btn{ text-transform: uppercase; letter-spacing: .09em; font-size: .78rem; padding: 14px 26px; border-radius: 2px; }
+.btn:hover{ transform:none; box-shadow: 0 0 0 3px rgba(53,224,207,.25); }
+nav a{ text-transform: uppercase; letter-spacing: .08em; font-size: .76rem; }
+@media(min-width: 901px){ nav{ gap: 26px; } }
+header{ background: rgba(5,13,28,.9); }
+
+/* Títulos de sección con filete */
+.section-head h2, .faq h2, .shop-teaser h2, .cta-in h2{ font-weight:600; letter-spacing:-.01em; }
+.section-head::before, .faq .eyebrow::before{
+  content:""; display:block; width:56px; height:4px; margin-bottom:18px; background: linear-gradient(90deg, var(--teal), var(--teal-deep));
+}
+.faq .eyebrow::before{ margin-bottom:14px; }
+.section-head h2{ font-size: clamp(2rem, 3.8vw, 3rem); }
+
+/* Franja de líneas: más institucional */
+.lines-strip ul{ border-radius:4px; }
+.lines-strip b{ text-transform: uppercase; letter-spacing:.06em; font-size:.8rem; }
+.service-card, .pos-feat, .sig-svc, .shop-card, .pos-shot, .pos-price, .sector, .sig-photo, .faq-list details, .shop-teaser-in, .cta-in{ border-radius:6px; }
+.sector h3{ text-transform: uppercase; letter-spacing:.05em; font-size:.95rem; }
