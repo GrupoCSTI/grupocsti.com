@@ -1505,3 +1505,99 @@ header{ background: rgba(5,13,28,.9); }
 .lines-strip b{ text-transform: uppercase; letter-spacing:.06em; font-size:.8rem; }
 .service-card, .pos-feat, .sig-svc, .shop-card, .pos-shot, .pos-price, .sector, .sig-photo, .faq-list details, .shop-teaser-in, .cta-in{ border-radius:6px; }
 .sector h3{ text-transform: uppercase; letter-spacing:.05em; font-size:.95rem; }
+
+/* =====================================================================
+   v6: lenguaje visual corporativo (banners con corte diagonal, líneas
+   finas que enmarcan, pestaña lateral, portada con panel diagonal)
+   ===================================================================== */
+:root{ --blue:#1f6fe0; --blue-deep:#0b3d91; }
+
+/* Banners de sección */
+.section-head{
+  --sec: var(--teal-deep); --sec2: #0b4f7a;
+  position:relative; max-width:none !important; margin: 0 0 44px;
+  padding: 42px 56px 42px 60px; color:#fff;
+  background: linear-gradient(100deg, var(--sec) 0%, var(--sec2) 100%);
+  clip-path: polygon(44px 0, 100% 0, 100% calc(100% - 44px), calc(100% - 44px) 100%, 0 100%, 0 44px);
+  overflow:hidden;
+}
+.section-head::before{ display:none !important; }
+.section-head::after{
+  content:""; position:absolute; top:0; bottom:0; right:0; width:42%; pointer-events:none;
+  background: repeating-linear-gradient(115deg, transparent 0 22px, rgba(255,255,255,.13) 22px 24px);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 60%); mask-image: linear-gradient(90deg, transparent, #000 60%);
+}
+.section-head > *{ position:relative; z-index:1; }
+.section-head h2{ color:#fff !important; margin:6px 0 10px; max-width: 24ch; font-size: clamp(1.8rem, 3.2vw, 2.7rem) !important; }
+.section-head p{ color: rgba(255,255,255,.88) !important; max-width: 62ch; margin:0; }
+.section-head .eyebrow{ color: rgba(255,255,255,.85) !important; }
+#servicios .section-head{ --sec: var(--blue); --sec2: var(--blue-deep); }
+#signage .section-head{ --sec:#0e5a9a; --sec2:#071a3a; }
+#pos .section-head{ --sec: var(--teal-deep); --sec2:#0b4f7a; }
+#sectores .section-head{ --sec: var(--blue); --sec2: var(--blue-deep); }
+#alcance .section-head{ --sec: var(--teal-deep); --sec2:#0b4f7a; }
+#elegirnos .section-head{ --sec: var(--blue); --sec2: var(--blue-deep); }
+#proceso .section-head{ --sec:#0e5a9a; --sec2:#071a3a; }
+
+/* Líneas finas que enmarcan el contenido (en secciones claras) */
+.light, .pos-sec{ overflow:hidden; }
+.light::before, .pos-sec::before{
+  top:0; bottom:0; left:calc(50% - 600px); right:auto; width:1px; height:auto;
+  background: linear-gradient(180deg, transparent, rgba(7,18,38,.18) 12%, rgba(7,18,38,.18) 88%, transparent); opacity:1;
+}
+.light::after, .pos-sec::after{
+  content:""; position:absolute; left:calc(50% - 600px); bottom:28px; width:min(46vw, 520px); height:4px; background: linear-gradient(90deg, var(--teal-deep), var(--blue)); pointer-events:none;
+}
+@media(max-width: 1260px){ .light::before, .pos-sec::before, .light::after, .pos-sec::after{ left:12px; } }
+@media(max-width: 700px){ .light::before, .pos-sec::before, .light::after, .pos-sec::after{ display:none; } }
+.light, .pos-sec{
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640' viewBox='0 0 640 640' fill='none' stroke='%2314A79A' stroke-opacity='.09' stroke-width='28'%3E%3Ccircle cx='320' cy='320' r='240'/%3E%3C/svg%3E"),
+    radial-gradient(900px 380px at 100% 0%, rgba(53,224,207,.10), transparent 70%),
+    linear-gradient(rgba(7,18,38,.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(7,18,38,.03) 1px, transparent 1px);
+  background-size: 640px 640px, auto, 44px 44px, 44px 44px;
+  background-position: 105% 70%, 0 0, 0 0, 0 0;
+  background-repeat: no-repeat, no-repeat, repeat, repeat;
+  background-color:#fff;
+}
+
+/* Portada con panel diagonal */
+.hero-bg::before{
+  content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+  background: linear-gradient(120deg, var(--teal) 0%, var(--teal-deep) 100%);
+  clip-path: polygon(0 0, 66% 0, 55% 100%, 0 100%); opacity:.95;
+}
+.hero-bg::after{
+  z-index:2;
+  background:
+    linear-gradient(180deg, rgba(5,13,28,.35), rgba(5,13,28,0) 30%, rgba(8,20,40,.85) 100%);
+  clip-path:none;
+}
+.hero-bg > img{ z-index:0; }
+.hero-bg{ isolation:isolate; }
+.hero .wrap > div:first-child{ position:relative; }
+.hero::after{
+  content:""; position:absolute; inset:0; z-index:0; pointer-events:none;
+  background: linear-gradient(120deg, rgba(5,13,28,.92) 0%, rgba(8,24,52,.88) 100%);
+  clip-path: polygon(0 0, 62% 0, 51% 100%, 0 100%);
+}
+.hero .wrap{ z-index:3; }
+.hero h1{ text-shadow:none; }
+@media(max-width: 900px){ .hero::after{ clip-path:none; background: rgba(5,13,28,.82); } .hero-bg::before{ display:none; } }
+
+/* Pestaña lateral fija */
+.side-tab{
+  position:fixed; right:0; top:132px; z-index:40; display:flex; align-items:center; gap:10px;
+  padding:12px 18px 12px 16px; background: #1b2740; color:#fff; text-decoration:none;
+  font: 600 .74rem 'Inter', sans-serif; text-transform:uppercase; letter-spacing:.08em;
+  border-radius: 4px 0 0 4px; box-shadow: -6px 8px 24px -10px rgba(0,0,0,.5);
+  transition: background .2s, padding .2s;
+}
+.side-tab svg{ width:20px; height:20px; stroke: var(--teal); flex:none; }
+.side-tab:hover{ background: var(--teal-deep); padding-right:26px; }
+@media(max-width: 700px){ .side-tab span{ display:none; } .side-tab{ top:auto; bottom:90px; padding:12px; } }
+
+/* Subtítulos de apartado con barra (como "nuestras unidades de negocio") */
+.sig-svcs, .pos-feats{ margin-top:6px; }
+.pos-ideal2 h3, .pos-price-tag{ letter-spacing:.06em; }
