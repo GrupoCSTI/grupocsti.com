@@ -7,7 +7,7 @@
   'use strict';
   var cfg = window.CSTI_CONFIG || {};
   var API = String(cfg.tiendaApi || '').replace(/\/+$/, '');
-  var WA = String(cfg.whatsapp || '525657824202').replace(/\D/g, '');
+  var WA = String(cfg.whatsapp || '525564030417').replace(/\D/g, '');
   var KEY = 'csti_catalogo_v1', KCART = 'csti_carrito_v1', KORD = 'csti_pedidos_v1', KFORM = 'csti_datos_v1';
   var ESTADOS_MX = ['Aguascalientes', 'Baja California', 'Baja California Sur', 'Campeche', 'Chiapas', 'Chihuahua', 'Ciudad de México', 'Coahuila', 'Colima', 'Durango', 'Estado de México', 'Guanajuato', 'Guerrero', 'Hidalgo', 'Jalisco', 'Michoacán', 'Morelos', 'Nayarit', 'Nuevo León', 'Oaxaca', 'Puebla', 'Querétaro', 'Quintana Roo', 'San Luis Potosí', 'Sinaloa', 'Sonora', 'Tabasco', 'Tamaulipas', 'Tlaxcala', 'Veracruz', 'Yucatán', 'Zacatecas'];
   var PASOS = [['pendiente_pago', 'Pedido recibido · esperando tu pago'], ['pago_recibido', 'Pago recibido'], ['envio_en_proceso', 'Envío en proceso'], ['enviado', 'Enviado'], ['entregado', 'Entregado']];
@@ -125,6 +125,9 @@
     var acciones = el('div', { class: 'shop-actions' });
     if (canBuy(p)) acciones.appendChild(el('button', { class: 'btn', type: 'button', text: 'Agregar al carrito', onclick: function () { cartAdd(p.id, 1); dlg.close(); openCart(); } }));
     acciones.appendChild(el('a', { class: canBuy(p) ? 'shop-btn2' : 'btn wa', href: consultaWa(p), target: '_blank', rel: 'noopener', text: p.disponibilidad === 'agotado' ? 'Preguntar por reposición' : canBuy(p) ? 'Preguntar por WhatsApp' : 'Pedir por WhatsApp' }));
+    var linkBtn = el('button', { class: 'shop-btn2', type: 'button', text: 'Copiar enlace del producto' });
+    linkBtn.addEventListener('click', function () { copyText(productUrl(p), linkBtn); });
+    acciones.appendChild(linkBtn);
     dlgBody.appendChild(el('div', null, main, thumbs));
     dlgBody.appendChild(el('div', { class: 'shop-dlg-info' },
       p.categoria ? el('span', { class: 'eyebrow', text: p.categoria }) : null,
@@ -136,7 +139,30 @@
       el('p', { class: 'shop-meta', text: state.live ? 'Pagas por depósito o transferencia; al confirmar tu pago preparamos tu envío.' : 'Precio y existencia sujetos a confirmación al momento de tu pedido.' })));
     show(0);
     if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+    try { history.replaceState(null, '', '#producto=' + encodeURIComponent(p.id)); } catch (e) {}
   }
+  /* Enlace único por producto: tienda.html#producto=<id> */
+  function productUrl(p) { return location.origin + location.pathname + '#producto=' + encodeURIComponent(p.id); }
+  function copyText(txt, btn) {
+    var base = btn.textContent;
+    function ok() { btn.textContent = 'Enlace copiado'; setTimeout(function () { btn.textContent = base; }, 1800); }
+    function fallback() {
+      var t = document.createElement('textarea'); t.value = txt; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select(); try { document.execCommand('copy'); ok(); } catch (e) { window.prompt('Copia este enlace:', txt); } document.body.removeChild(t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(ok, fallback); else fallback();
+  }
+  function openFromHash() {
+    var m = /^#producto=(.+)$/.exec(location.hash || ''); if (!m) return false;
+    var id; try { id = decodeURIComponent(m[1]); } catch (e) { return false; }
+    var p = state.items.filter(function (x) { return String(x.id) === id || (x.sku && String(x.sku) === id); })[0];
+    if (!p) return false;
+    var t = document.getElementById('tienda'); if (t && t.scrollIntoView) t.scrollIntoView();
+    if (!dlg.open) openDetail(p);
+    return true;
+  }
+  dlg.addEventListener('close', function () { if (/^#producto=/.test(location.hash || '')) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} } });
+  window.addEventListener('hashchange', function () { openFromHash(); });
   document.getElementById('shopDlgClose').addEventListener('click', function () { dlg.close(); });
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   search.addEventListener('input', function () { state.q = search.value; render(); });
@@ -326,6 +352,7 @@
   }
 
   loadCatalog(false).then(function () {
+    if (openFromHash()) return;
     var m = /^#pedido=([a-f0-9]{32})$/.exec(location.hash || '');
     if (m && API) { document.getElementById('tienda').scrollIntoView(); verPedido(m[1]); }
   });

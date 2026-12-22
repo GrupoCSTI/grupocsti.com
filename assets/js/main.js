@@ -660,3 +660,14 @@ if(board){
   });
   lb.addEventListener('click', function(e){ if (e.target === lb || e.target.closest('.sig-lb-close')) lb.close(); });
 })();
+
+/* Comparador antes / después */
+(function(){
+  document.querySelectorAll('.ba').forEach(function(ba){
+    var r = ba.querySelector('input[type=range]'), b = ba.querySelector('.ba-before'), h = ba.querySelector('.ba-handle');
+    if (!r || !b) return;
+    function set(v){ b.style.clipPath = 'inset(0 ' + (100 - v) + '% 0 0)'; if (h) h.style.left = v + '%'; }
+    r.addEventListener('input', function(){ set(r.value); });
+    set(r.value);
+  });
+})();

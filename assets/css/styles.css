@@ -1601,3 +1601,29 @@ header{ background: rgba(5,13,28,.9); }
 /* Subtítulos de apartado con barra (como "nuestras unidades de negocio") */
 .sig-svcs, .pos-feats{ margin-top:6px; }
 .pos-ideal2 h3, .pos-price-tag{ letter-spacing:.06em; }
+
+/* --- Redes y soporte / mantenimiento con fotos --- */
+.redes-strip{ margin-top: 56px; }
+.redes-strip .maint-head, .maint-strip .maint-head{ margin-bottom: 22px; }
+.redes-grid{ display:grid; grid-template-columns: .8fr 1.2fr; gap:18px; align-items:stretch; }
+.ba{ position:relative; margin:0; border-radius:6px; overflow:hidden; background:#0b1730; aspect-ratio: 748/1100; max-height: 640px; width:100%; justify-self:start; box-shadow: 0 24px 50px -28px rgba(7,18,38,.55); border:1px solid var(--line-soft); }
+.ba img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+.ba-before{ clip-path: inset(0 50% 0 0); }
+.ba-handle{ position:absolute; top:0; bottom:0; left:50%; width:3px; margin-left:-1.5px; background:#fff; box-shadow: 0 0 0 1px rgba(7,18,38,.25); pointer-events:none; }
+.ba-handle::after{ content:"\2194"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:38px; height:38px; border-radius:50%; background: var(--teal); color: var(--bg-deep); display:grid; place-items:center; font-weight:700; box-shadow:0 4px 14px rgba(0,0,0,.35); }
+.ba input[type=range]{ position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:ew-resize; }
+.ba input[type=range]:focus-visible + *, .ba:focus-within .ba-handle::after{ outline:3px solid #fff; }
+.ba-tag{ position:absolute; top:12px; padding:5px 10px; font: 600 .68rem 'Inter', sans-serif; text-transform:uppercase; letter-spacing:.1em; color:#fff; background: rgba(7,18,38,.8); border-radius:2px; pointer-events:none; }
+.ba-tag-b{ left:12px; } .ba-tag-a{ right:12px; background: var(--teal-deep); }
+.ba figcaption, .rphoto figcaption{ position:absolute; left:0; right:0; bottom:0; padding:30px 14px 12px; font-size:.82rem; color:#fff; background: linear-gradient(transparent, rgba(3,9,20,.88)); pointer-events:none; }
+.redes-side{ display:grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap:18px; }
+.rphoto{ position:relative; margin:0; overflow:hidden; border-radius:6px; background:#0b1730; min-height:230px; border:1px solid var(--line-soft); }
+.rphoto.wide{ grid-column: 1 / -1; }
+.rphoto img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform .5s ease; }
+.rphoto:hover img{ transform: scale(1.05); }
+.maint-photos{ display:grid; grid-template-columns: repeat(3,1fr); gap:18px; margin-top: 26px; }
+.maint-photos .rphoto{ min-height: 300px; }
+@media(max-width: 900px){ .redes-grid{ grid-template-columns:1fr; } .ba{ max-height:560px; justify-self:center; max-width:520px; } .maint-photos{ grid-template-columns:1fr; } .maint-photos .rphoto{ min-height:240px; } }
+@media(max-width: 520px){ .redes-side{ grid-template-columns:1fr; } }
+.redes-strip .maint-head{ font-size:0.85rem; font-family:'IBM Plex Mono', monospace; letter-spacing:0.08em; text-transform:uppercase; color:var(--teal-deep); }
+.rphoto img[src*="redes-ping"]{ object-position: left top; }

@@ -5,5 +5,5 @@
    whatsapp:  número con lada de país, sin + ni espacios. */
 window.CSTI_CONFIG = {
   tiendaApi: 'https://emphatic-upriver-borax.ngrok-free.dev',
-  whatsapp: '525657824202'
+  whatsapp: '525564030417'
 };
