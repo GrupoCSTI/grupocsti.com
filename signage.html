@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signage digital — Grupo Conecta Sistemas TI</title>
+<meta name="description" content="Instalación, configuración, cableado y soporte de pantallas, menús digitales y videowalls para tu negocio.">
+
+<link rel="canonical" href="https://grupocsti.com/signage.html">
+<meta name="theme-color" content="#081428">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Grupo Conecta Sistemas TI">
+<meta property="og:title" content="Signage digital — Grupo Conecta Sistemas TI">
+<meta property="og:description" content="Instalación, configuración, cableado y soporte de pantallas, menús digitales y videowalls para tu negocio.">
+<meta property="og:url" content="https://grupocsti.com/signage.html">
+<meta property="og:image" content="https://grupocsti.com/assets/img/signage-cuatro.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Favicon con tu logo vectorizado para la pestaña del navegador -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'><circle cx='20' cy='20' r='4.5' fill='%2335E0CF'/><circle cx='20' cy='6' r='3' fill='%23ffffff'/><circle cx='32' cy='13' r='3' fill='%23ffffff'/><circle cx='32' cy='27' r='3' fill='%23ffffff'/><circle cx='20' cy='34' r='3' fill='%23ffffff'/><circle cx='8' cy='27' r='3' fill='%23ffffff'/><circle cx='8' cy='13' r='3' fill='%23ffffff'/><g stroke='%2335E0CF' stroke-width='1.4' opacity='0.7'><line x1='20' y1='20' x2='20' y2='6'/><line x1='20' y1='20' x2='32' y2='13'/><line x1='20' y1='20' x2='32' y2='27'/><line x1='20' y1='20' x2='20' y2='34'/><line x1='20' y1='20' x2='8' y2='27'/><line x1='20' y1='20' x2='8' y2='13'/></g></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- Canvas en segundo plano para el efecto de Fibra Óptica y Destellos -->
+<canvas id="fiberBgCanvas"></canvas>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Grupo Conecta Sistemas TI, inicio">
+      <svg class="mark" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="4.5" fill="#35E0CF"/>
+        <circle cx="20" cy="6" r="3" fill="#fff"/>
+        <circle cx="32" cy="13" r="3" fill="#fff"/>
+        <circle cx="32" cy="27" r="3" fill="#fff"/>
+        <circle cx="20" cy="34" r="3" fill="#fff"/>
+        <circle cx="8" cy="27" r="3" fill="#fff"/>
+        <circle cx="8" cy="13" r="3" fill="#fff"/>
+        <g stroke="#35E0CF" stroke-width="1.4" opacity="0.7">
+          <line x1="20" y1="20" x2="20" y2="6"/>
+          <line x1="20" y1="20" x2="32" y2="13"/>
+          <line x1="20" y1="20" x2="32" y2="27"/>
+          <line x1="20" y1="20" x2="20" y2="34"/>
+          <line x1="20" y1="20" x2="8" y2="27"/>
+          <line x1="20" y1="20" x2="8" y2="13"/>
+        </g>
+      </svg>
+      <strong>GRUPO CONECTA&nbsp;SISTEMAS&nbsp;TI</strong>
+    </a>
+    <nav id="siteNav">
+      <a href="nosotros.html">Nosotros</a>
+      <div class="nav-dd">
+        <a href="servicios.html" class="nav-dd-t" aria-haspopup="true">Servicios</a>
+        <div class="nav-dd-menu">
+          <a href="servicios.html">Infraestructura y software</a>
+          <a href="servicios.html#redes">Redes y soporte</a>
+          <a href="servicios.html#mantenimiento">Mantenimiento preventivo y correctivo</a>
+        </div>
+      </div>
+      <a href="signage.html" class="active" aria-current="page">Signage</a>
+      <a href="pos.html">Sistema POS</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="contacto.html">Contacto</a>
+      <button class="btn nav-cta open-contact-modal">Cotizar</button>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<section class="signage" id="signage">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Signage digital</span>
+      <h2>Pantallas que comunican por tu negocio, todo el día</h2>
+      <p>Menús digitales, pantallas verticales, tótems y videowalls para restaurantes, tiendas, oficinas y cadenas con varias sucursales. Nos encargamos de todo el proyecto, de principio a fin.</p>
+    </div>
+
+    <div class="sig-svcs reveal">
+      <div class="sig-svc"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 20h16M7 20V8l5-4 5 4v12"/><path d="M10 20v-5h4v5"/></svg><h3>Instalación</h3><p>Montaje de pantallas en pared, techo, columna o tótem, con soportes seguros y alineación en videowalls.</p></div>
+      <div class="sig-svc"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg><h3>Configuración</h3><p>Plataforma de gestión, reproductores, horarios, listas de contenido y actualización remota por sucursal.</p></div>
+      <div class="sig-svc"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 8h6v8H3zM15 8h6v8h-6z"/><path d="M9 12h6"/></svg><h3>Cableado</h3><p>Cableado de red, video y energía, ordenado y canalizado, para que el equipo quede limpio y confiable.</p></div>
+      <div class="sig-svc"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 13a8 8 0 0116 0v4a2 2 0 01-2 2h-1v-6h3M4 13v4a2 2 0 002 2h1v-6H4"/></svg><h3>Soporte</h3><p>Monitoreo, soporte remoto y visitas a sitio cuando algo falle o quieras cambiar pantallas y contenido.</p></div>
+    </div>
+
+    <div class="sig-gallery reveal" aria-label="Proyectos de signage instalados">
+      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-torre.webp" data-cap="Tótem de 3 pantallas en restaurante" aria-label="Ampliar: Tótem de 3 pantallas en restaurante"><img decoding="async" src="assets/img/signage-torre.webp" alt="Tótem de tres pantallas apagadas en un restaurante" loading="lazy"></button><figcaption>Tótem de 3 pantallas en restaurante</figcaption></figure>
+      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-instalacion.webp" data-cap="Instalación de soporte para pantallas" aria-label="Ampliar: Instalación de soporte para pantallas"><img decoding="async" src="assets/img/signage-instalacion.webp" alt="Técnico instalando el soporte de una pantalla en pared" loading="lazy"></button><figcaption>Instalación de soporte para pantallas</figcaption></figure>
+      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-colgante.webp" data-cap="Pantalla vertical suspendida en tienda" aria-label="Ampliar: Pantalla vertical suspendida en tienda"><img decoding="async" src="assets/img/signage-colgante.webp" alt="Pantalla vertical colgada del techo en una tienda" loading="lazy"></button><figcaption>Pantalla vertical suspendida en tienda</figcaption></figure>
+      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-videowall.webp" data-cap="Videowall de 2×3 en recepción" aria-label="Ampliar: Videowall de 2×3 en recepción"><img decoding="async" src="assets/img/signage-videowall.webp" alt="Videowall de seis pantallas en una pared" loading="lazy"></button><figcaption>Videowall de 2×3 en recepción</figcaption></figure>
+      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-tres.webp" data-cap="Menú digital de 3 pantallas" aria-label="Ampliar: Menú digital de 3 pantallas"><img decoding="async" src="assets/img/signage-tres.webp" alt="Tres pantallas suspendidas sobre una cocina" loading="lazy"></button><figcaption>Menú digital de 3 pantallas</figcaption></figure>
+      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-cinco.webp" data-cap="Menú vertical de 5 pantallas" aria-label="Ampliar: Menú vertical de 5 pantallas"><img decoding="async" src="assets/img/signage-cinco.webp" alt="Cinco pantallas verticales en una cafetería" loading="lazy"></button><figcaption>Menú vertical de 5 pantallas</figcaption></figure>
+      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-ocho.webp" data-cap="8 pantallas verticales en mostrador" aria-label="Ampliar: 8 pantallas verticales en mostrador"><img decoding="async" src="assets/img/signage-ocho.webp" alt="Ocho pantallas verticales sobre un mostrador" loading="lazy"></button><figcaption>8 pantallas verticales en mostrador</figcaption></figure>
+      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-cuatro.webp" data-cap="Menú digital de 4 pantallas" aria-label="Ampliar: Menú digital de 4 pantallas"><img decoding="async" src="assets/img/signage-cuatro.webp" alt="Cuatro pantallas de menú sobre un mostrador" loading="lazy"></button><figcaption>Menú digital de 4 pantallas</figcaption></figure>
+    </div>
+
+    <div class="sig-actions">
+      <button class="btn open-contact-modal">Cotizar signage</button>
+      <a class="btn ghost" href="servicios.html">Ver todos los servicios</a>
+    </div>
+  </div>
+</section>
+<dialog id="sigLightbox" class="sig-lightbox"><button type="button" class="sig-lb-close" aria-label="Cerrar">&times;</button><img alt=""><p></p></dialog>
+<section class="sectors" id="sectores">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Sectores</span>
+      <h2>Soluciones para cada tipo de negocio</h2>
+    </div>
+    <div class="sectors-grid reveal">
+      <div class="sector"><img decoding="async" src="assets/img/signage-tres.webp" alt="" loading="lazy"><div><h3>Restaurantes y comida rápida</h3><p>Menús digitales, punto de venta y red para cocina y mostrador.</p></div></div>
+      <div class="sector"><img decoding="async" src="assets/img/signage-colgante.webp" alt="" loading="lazy"><div><h3>Autoservicio y tiendas</h3><p>Pantallas de promociones, POS con inventario y cámaras de seguridad.</p></div></div>
+      <div class="sector"><img decoding="async" src="assets/img/signage-videowall.webp" alt="" loading="lazy"><div><h3>Oficinas y corporativos</h3><p>Videowalls, salas de juntas, redes y soporte para tus equipos.</p></div></div>
+      <div class="sector"><img decoding="async" src="assets/img/signage-cinco.webp" alt="" loading="lazy"><div><h3>Cafeterías y comercios locales</h3><p>Soluciones sencillas, bien instaladas y con soporte cercano.</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="cta-band">
+  <div class="wrap">
+    <div class="cta-in reveal">
+      <h2>¿Tienes un proyecto en mente?</h2>
+      <p>Cuéntanos qué necesitas: red, punto de venta, cámaras, signage o software. Te respondemos con una propuesta clara.</p>
+      <div class="cta-btns"><button class="btn open-contact-modal">Hablar con nosotros</button><a class="btn" href="https://wa.me/525564030417" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="brand">
+          <svg class="mark" viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="4.5" fill="#35E0CF"/>
+            <circle cx="20" cy="6" r="3" fill="#fff"/>
+            <circle cx="32" cy="13" r="3" fill="#fff"/>
+            <circle cx="32" cy="27" r="3" fill="#fff"/>
+            <circle cx="20" cy="34" r="3" fill="#fff"/>
+            <circle cx="8" cy="27" r="3" fill="#fff"/>
+            <circle cx="8" cy="13" r="3" fill="#fff"/>
+            <g stroke="#35E0CF" stroke-width="1.4" opacity="0.7">
+              <line x1="20" y1="20" x2="20" y2="6"/>
+              <line x1="20" y1="20" x2="32" y2="13"/>
+              <line x1="20" y1="20" x2="32" y2="27"/>
+              <line x1="20" y1="20" x2="20" y2="34"/>
+              <line x1="20" y1="20" x2="8" y2="27"/>
+              <line x1="20" y1="20" x2="8" y2="13"/>
+            </g>
+          </svg>
+          <strong>GRUPO CONECTA TI</strong>
+        </div>
+        <p>Especialistas en infraestructura tecnológica, despliegue de hardware y desarrollo de software a medida para Empresas, PyMEs y Negocios Locales en todo México.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="signage.html">Signage digital</a></li>
+          <li><a href="pos.html">Sistema POS</a></li>
+          <li><a href="tienda.html">Tienda de tecnología</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="servicios.html">Infraestructura y redes</a></li>
+          <li><a href="servicios.html#redes">Cableado estructurado</a></li>
+          <li><a href="servicios.html">Desarrollo de software</a></li>
+          <li><a href="servicios.html">Cámaras de seguridad</a></li>
+          <li><a href="signage.html">Signage digital</a></li>
+          <li><a href="servicios.html#mantenimiento">Mantenimiento y soporte</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto Directo</h4>
+        <div class="footer-contact-info">
+          <span><strong>Hugo Gómez</strong><br>Coordinador Finanzas</span>
+          <button class="btn open-contact-modal" style="margin-top: 8px; width: fit-content; padding: 8px 16px; font-size: 0.8rem;">Contactar ahora</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>&copy; Grupo Conecta Sistemas TI. Todos los derechos reservados. <a class="foot-legal" href="privacidad.html">Aviso de privacidad</a> · <a class="foot-legal" href="terminos.html">Términos de la tienda</a></span>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/company/grupo-conecta-sistemas-ti" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 110-4.13 2.07 2.07 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+        </a>
+        <a href="https://wa.me/525564030417" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.02 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.44 1.34 4.93L2 22l5.25-1.37a9.9 9.9 0 004.77 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.52 2 12.02 2zm0 18.18h-.01a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.11.82.83-3.03-.2-.31a8.23 8.23 0 01-1.26-4.37c0-4.55 3.7-8.25 8.25-8.25 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 012.42 5.84c0 4.55-3.71 8.21-8.26 8.21zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.15.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.85.83-.85 2.03s.87 2.35 1 2.51c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Modal emergente de contacto con submodal de correos -->
+<div class="modal-overlay" id="contactModal" aria-hidden="true">
+  <div class="modal-card">
+    <button class="modal-close" id="closeModal" aria-label="Cerrar ventana">&times;</button>
+    
+    <!-- Vista principal del modal (Dirigido a tu WhatsApp 5657824202) -->
+    <div class="modal-view" id="mainModalView">
+      <span class="eyebrow">Contacto directo</span>
+      <h3 style="margin-top: 6px;">¿Cómo deseas contactarnos?</h3>
+      <p>Elige tu canal preferido para dar seguimiento a tu proyecto.</p>
+      
+      <div class="modal-links">
+        <a href="https://wa.me/525564030417" target="_blank" rel="noopener" class="contact-option whatsapp">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12.02 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.44 1.34 4.93L2 22l5.25-1.37a9.9 9.9 0 004.77 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.52 2 12.02 2zm0 18.18h-.01a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.11.82.83-3.03-.2-.31a8.23 8.23 0 01-1.26-4.37c0-4.55 3.7-8.25 8.25-8.25 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 012.42 5.84c0 4.55-3.71 8.21-8.26 8.21zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.15.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.85.83-.85 2.03s.87 2.35 1 2.51c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+          </div>
+          <span>WhatsApp</span>
+        </a>
+
+        <button class="contact-option email" id="btnShowEmailSubmodal">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <span>Correo Electrónico</span>
+        </button>
+
+        <a href="https://www.linkedin.com/company/grupo-conecta-sistemas-ti" target="_blank" rel="noopener" class="contact-option linkedin">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 110-4.13 2.07 2.07 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </div>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Subvista / Submodal para correos electrónicos -->
+    <div class="modal-view hidden" id="emailModalView">
+      <button class="modal-back" id="btnBackToMainModal">&larr; Volver a opciones</button>
+      <span class="eyebrow">Contacto por correo</span>
+      <h3 style="margin-top: 4px;">Escríbenos por correo</h3>
+      <p>Envía tu requerimiento directamente a la persona encargada.</p>
+
+      <div class="modal-links">
+        <a href="mailto:hugo.gomez@grupocsti.com" class="contact-option email">
+          <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div class="person-email-option">
+            <span class="name">Hugo Gómez</span>
+            <span class="role">Coordinador de Finanzas</span>
+            <span class="email-address">hugo.gomez@grupocsti.com</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Widget Chatbot Flotante Estilo Terminal (Dirigido al Bot 5657824202) -->
+<div class="chatbot-widget">
+  <div class="chatbot-panel" id="chatbotPanel">
+    <div class="chatbot-header">
+      <div class="chatbot-title-cmd">
+        <span>ASISTENCIA_CONECTA_TI</span>
+      </div>
+      <div class="chatbot-controls">
+        <div class="chatbot-dot"></div>
+        <div class="chatbot-dot"></div>
+      </div>
+    </div>
+    <div class="chatbot-body">
+      <div class="cmd-terminal-text" id="cmdTerminalText"><span class="cmd-cursor"></span></div>
+      
+      <a href="https://wa.me/525564030417?text=Hola,%20solicito%20asistencia%20de%20cortes%C3%ADa." target="_blank" rel="noopener" class="chatbot-wa-btn" id="cmdWaBtn">
+        <svg viewBox="0 0 24 24"><path d="M12.02 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.44 1.34 4.93L2 22l5.25-1.37a9.9 9.9 0 004.77 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.52 2 12.02 2zm0 18.18h-.01a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.11.82.83-3.03-.2-.31a8.23 8.23 0 01-1.26-4.37c0-4.55 3.7-8.25 8.25-8.25 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 012.42 5.84c0 4.55-3.71 8.21-8.26 8.21zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.15.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.85.83-.85 2.03s.87 2.35 1 2.51c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+        RECIBIR ASISTENCIA DE CORTESÍA
+      </a>
+    </div>
+  </div>
+
+  <button class="chatbot-trigger" id="chatbotTrigger" aria-label="Abrir asistente de cortesía">
+    <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H4v-4h11v4zm0-5H4V9h11v4zm5 5h-4V9h4v9z"/></svg>
+  </button>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+<script>if(/^#pedido=[a-f0-9]{32}$/.test(location.hash))location.replace("tienda.html"+location.hash);</script>
+
+<a class="side-tab" href="https://wa.me/525564030417" target="_blank" rel="noopener" aria-label="Cotiza por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Cotiza por WhatsApp</span></a>
+</body>
+</html>

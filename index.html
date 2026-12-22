@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Grupo Conecta Sistemas TI — Infraestructura, software y despliegue de hardware</title>
-<meta name="description" content="Infraestructura TI, signage digital, sistema POS, desarrollo de software y despliegue de hardware para Empresas, PyMEs y Negocios Locales a nivel nacional.">
+<title>Grupo Conecta Sistemas TI — Infraestructura, signage, POS y software</title>
+<meta name="description" content="Redes, signage digital, sistema POS desde $99 al mes, cámaras y tienda de TI para empresas y negocios locales.">
 
+<link rel="canonical" href="https://grupocsti.com/">
 <meta name="theme-color" content="#081428">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
@@ -32,7 +33,7 @@
 
 <header>
   <div class="wrap">
-    <div class="brand">
+    <a class="brand" href="index.html" aria-label="Grupo Conecta Sistemas TI, inicio">
       <svg class="mark" viewBox="0 0 40 40" fill="none">
         <circle cx="20" cy="20" r="4.5" fill="#35E0CF"/>
         <circle cx="20" cy="6" r="3" fill="#fff"/>
@@ -51,15 +52,22 @@
         </g>
       </svg>
       <strong>GRUPO CONECTA&nbsp;SISTEMAS&nbsp;TI</strong>
-    </div>
+    </a>
     <nav id="siteNav">
-      <a href="#nosotros" data-nav>Quiénes somos</a>
-      <a href="#proceso" data-nav>Proceso</a>
-      <a href="#servicios" data-nav>Servicios</a>
-      <a href="#signage" data-nav>Signage</a>
-      <a href="#pos" data-nav>Sistema POS</a>
+      <a href="nosotros.html">Nosotros</a>
+      <div class="nav-dd">
+        <a href="servicios.html" class="nav-dd-t" aria-haspopup="true">Servicios</a>
+        <div class="nav-dd-menu">
+          <a href="servicios.html">Infraestructura y software</a>
+          <a href="servicios.html#redes">Redes y soporte</a>
+          <a href="servicios.html#mantenimiento">Mantenimiento preventivo y correctivo</a>
+        </div>
+      </div>
+      <a href="signage.html">Signage</a>
+      <a href="pos.html">Sistema POS</a>
       <a href="tienda.html">Tienda</a>
-      <button class="btn nav-cta open-contact-modal">Contactar</button>
+      <a href="contacto.html">Contacto</a>
+      <button class="btn nav-cta open-contact-modal">Cotizar</button>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
   </div>
@@ -67,10 +75,10 @@
 
 <section class="hero">
   <div class="hero-bg" aria-hidden="true">
-    <img src="assets/img/signage-cuatro.jpg" alt="" fetchpriority="high">
-    <img src="assets/img/signage-tres.jpg" alt="" loading="lazy">
-    <img src="assets/img/signage-cinco.jpg" alt="" loading="lazy">
-    <img src="assets/img/signage-ocho.jpg" alt="" loading="lazy">
+    <img decoding="async" src="assets/img/signage-cuatro.webp" alt="" fetchpriority="high">
+    <img decoding="async" src="assets/img/signage-tres.webp" alt="" loading="lazy">
+    <img decoding="async" src="assets/img/signage-cinco.webp" alt="" loading="lazy">
+    <img decoding="async" src="assets/img/signage-ocho.webp" alt="" loading="lazy">
   </div>
   <div class="wrap">
     <div>
@@ -78,7 +86,7 @@
       <h1 id="heroH1">Infraestructura y Software <em>adaptado a la escala</em> de tu negocio.</h1>
       <p class="lead" id="heroLead">Desde grandes proyectos multisucursal hasta comercios e industrias locales: desplegamos redes, puntos de venta (POS), soporte de campo y software a la medida con total solidez operativa.</p>
       <div class="hero-actions" id="heroActions">
-        <a class="btn hero-btn-anim" href="#pos">Sistema de Punto de Venta</a>
+        <a class="btn hero-btn-anim" href="pos.html">Sistema de Punto de Venta</a>
         <button class="btn ghost open-contact-modal hero-btn-anim">Contactar</button>
       </div>
     </div>
@@ -92,10 +100,10 @@
 <section class="lines-strip" aria-label="Lo que hacemos">
   <div class="wrap">
     <ul>
-      <li><a href="#servicios"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 14v-3M12 14V8M17 14v-3"/></svg><b>Redes y cableado</b><span>Infraestructura y conectividad</span></a></li>
-      <li><a href="#signage"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></svg><b>Signage digital</b><span>Pantallas, instalación y soporte</span></a></li>
-      <li><a href="#pos"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><b>Sistema POS</b><span>Punto de venta desde $99 al mes</span></a></li>
-      <li><a href="#servicios"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 8h11a2 2 0 012 2v5H4z"/><path d="M17 11l4-2v7l-4-2"/></svg><b>Cámaras de seguridad</b><span>Instalación y monitoreo</span></a></li>
+      <li><a href="servicios.html"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 14v-3M12 14V8M17 14v-3"/></svg><b>Redes y cableado</b><span>Infraestructura y conectividad</span></a></li>
+      <li><a href="signage.html"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></svg><b>Signage digital</b><span>Pantallas, instalación y soporte</span></a></li>
+      <li><a href="pos.html"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><b>Sistema POS</b><span>Punto de venta desde $99 al mes</span></a></li>
+      <li><a href="servicios.html"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 8h11a2 2 0 012 2v5H4z"/><path d="M17 11l4-2v7l-4-2"/></svg><b>Cámaras de seguridad</b><span>Instalación y monitoreo</span></a></li>
       <li><a href="tienda.html"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M5 7h14l-1.5 11h-11z"/><path d="M9 7a3 3 0 016 0"/></svg><b>Tienda de TI</b><span>Equipo y accesorios</span></a></li>
     </ul>
   </div>
@@ -177,269 +185,6 @@
     </div>
   </div>
 </section>
-
-<section class="process" id="proceso">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Enfoque en proyectos multisucursal</span>
-      <h2 style="color:#fff;">Diseñado para el despliegue en cadenas y franquicias</h2>
-      <p>Coordinación centralizada con ejecución local en cada sucursal — aplicable a redes con decenas o cientos de puntos de venta.</p>
-    </div>
-    <div class="timeline reveal">
-      <div class="tl-step">
-        <div class="tl-node">01</div>
-        <h3>Levantamiento</h3>
-        <p>Diagnóstico de sitio y validación de requerimientos por sucursal.</p>
-      </div>
-      <div class="tl-step">
-        <div class="tl-node">02</div>
-        <h3>Instalación</h3>
-        <p>Montaje de equipo, cableado y configuración en campo.</p>
-      </div>
-      <div class="tl-step">
-        <div class="tl-node">03</div>
-        <h3>Validación</h3>
-        <p>Pruebas funcionales y checklist de calidad por punto.</p>
-      </div>
-      <div class="tl-step">
-        <div class="tl-node">04</div>
-        <h3>Soporte</h3>
-        <p>Acompañamiento y soporte post-instalación de 1er y 2do nivel.</p>
-      </div>
-    </div>
-    <div class="process-note reveal">
-      Trabajamos por proyecto: coordinación centralizada con ejecución local en cada sucursal. Hemos trabajado con diferentes empresas y cadenas comerciales a nivel nacional.
-    </div>
-
-    <!-- Tablero multisucursal dentro de la sección de Proceso -->
-    <div style="margin-top: 64px;" id="tablero">
-      <div class="section-head reveal">
-        <span class="eyebrow">Reportes y tableros</span>
-        <h2 style="color:#fff;">Así se ve el seguimiento de un despliegue multisucursal</h2>
-        <p>Para proyectos de instalación masiva desarrollamos tableros a medida que muestran el estatus de cada sucursal en tiempo real. Esta es una simulación en vivo de cómo se vería.</p>
-      </div>
-
-      <div class="board reveal">
-        <div class="board-summary">
-          <div class="board-progress">
-            <div class="board-progress-bar" id="boardProgressBar"></div>
-          </div>
-          <div class="board-summary-text">
-            <span id="boardPercent">0%</span> de sucursales validadas · <span id="boardCount">0/6</span>
-          </div>
-        </div>
-        <div class="board-table" id="boardTable">
-          <div class="board-row board-head">
-            <span>Sucursal</span><span>Ciudad</span><span>Estatus</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="light" id="servicios">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Nuestros servicios</span>
-      <h2>Líneas de servicio integradas en un mismo ciclo de vida</h2>
-      <p>Integradas para acompañar la operación tecnológica de tu negocio de inicio a fin.</p>
-    </div>
-    <div class="services-grid reveal">
-      <div class="service-card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="4" y="3" width="16" height="6" rx="1"/><rect x="4" y="15" width="16" height="6" rx="1"/><circle cx="8" cy="6" r=".6" fill="#35E0CF"/><circle cx="8" cy="18" r=".6" fill="#35E0CF"/></svg></div>
-        <h3>Infraestructura y Soporte TI</h3>
-        <p>Mantenimiento preventivo/correctivo, soporte 1er y 2do nivel, remoto y presencial.</p>
-      </div>
-      <div class="service-card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 20V10a2 2 0 012-2h12a2 2 0 012 2v10"/><path d="M9 20v-4h6v4"/><path d="M8 8V5M12 8V5M16 8V5"/></svg></div>
-        <h3>Cableado Estructurado y Redes</h3>
-        <p>Diseño, instalación y certificación de cableado y configuración de red.</p>
-      </div>
-      <div class="service-card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="1"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg></div>
-        <h3>Instalación de Hardware</h3>
-        <p>PC's, pantallas Smart TV / Samsung, equipos de audioconferencia y periféricos.</p>
-      </div>
-      <div class="service-card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><polyline points="4,17 9,11 13,14 20,6"/><polyline points="15,6 20,6 20,11"/></svg></div>
-        <h3>Desarrollo de Software</h3>
-        <p>Sistemas de inventarios, aplicativos web y automatizaciones a la medida.</p>
-      </div>
-      <div class="service-card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M10 7h4M10 11h4M10 15h4"/><path d="M8 3v18"/></svg></div>
-        <h3>Configuración de Multifuncionales a PC</h3>
-        <p>Instalación de controladores, escáner a red, puertos IP y enlace seguro de impresoras multifuncionales a equipos PC.</p>
-      </div>
-      <div class="service-card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="5" y="3" width="14" height="18" rx="1"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="12" x2="15" y2="12"/></svg></div>
-        <h3>Imagen Corporativa</h3>
-        <p>Generación e instalación de imágenes corporativas en equipos.</p>
-      </div>
-      <div class="service-card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="2" y="15" width="5" height="6" rx="1"/><rect x="17" y="15" width="5" height="6" rx="1"/></svg></div>
-        <h3>Soporte y Mesa de Ayuda</h3>
-        <p>Atención a incidentes, instalación de software y configuración de periféricos.</p>
-      </div>
-      <div class="service-card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M2 8a2 2 0 012-2h9l3 3h4a2 2 0 012 2v7a2 2 0 01-2 2H4a2 2 0 01-2-2V8z"/><circle cx="12" cy="13" r="3.5"/><line x1="6" y1="9" x2="8" y2="9"/></svg></div>
-        <h3>Instalación de Cámaras de Seguridad</h3>
-        <p>Cámaras de videovigilancia con gestión desde app móvil, y almacenamiento local y en la nube.</p>
-      </div>
-    </div>
-
-    <!-- Redes y soporte: fotos de proyectos -->
-    <div class="redes-strip reveal">
-      <div class="maint-head">Redes y soporte</div>
-      <div class="redes-grid">
-        <figure class="ba" id="baRack">
-          <img class="ba-after" src="assets/img/redes-despues.jpg" alt="Gabinete de red ordenado, con cables etiquetados y peinados" loading="lazy">
-          <img class="ba-before" src="assets/img/redes-antes.jpg" alt="Gabinete de red con cables desordenados antes del trabajo" loading="lazy">
-          <span class="ba-tag ba-tag-b">Antes</span><span class="ba-tag ba-tag-a">Después</span>
-          <span class="ba-handle" aria-hidden="true"></span>
-          <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después del cableado">
-          <figcaption>Ordenamiento de gabinete y cableado de red</figcaption>
-        </figure>
-        <div class="redes-side">
-          <figure class="rphoto wide"><img src="assets/img/redes-switch.jpg" alt="Conexiones en un switch de red" loading="lazy"><figcaption>Conexión y pruebas en switch</figcaption></figure>
-          <figure class="rphoto"><img src="assets/img/redes-ping.jpg" alt="Prueba de conectividad con ping sin pérdida de paquetes" loading="lazy"><figcaption>Pruebas de conectividad</figcaption></figure>
-          <figure class="rphoto"><img src="assets/img/redes-equipo.jpg" alt="Equipo de cómputo y teléfono IP configurados en un escritorio" loading="lazy"><figcaption>Equipo y telefonía configurados</figcaption></figure>
-        </div>
-      </div>
-    </div>
-
-    <!-- Tira de Mantenimiento integrada directamente -->
-    <div class="maint-strip reveal">
-      <div class="maint-head">Mantenimiento preventivo y correctivo</div>
-      <div class="maint-grid">
-        <div class="maint-item">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="4" width="18" height="13" rx="1"/><path d="M8 21h8M12 17v4"/><path d="M9 9l1.8 1.8L15 7"/></svg></div>
-          <h4>Diagnóstico y revisión</h4>
-          <p>Inspección periódica de equipos para detectar fallas antes de que afecten la operación.</p>
-        </div>
-        <div class="maint-item">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M14.7 6.3a4 4 0 11-5.4 5.4L4 17v3h3l5.3-5.3"/><path d="M13 6l5 5"/></svg></div>
-          <h4>Mantenimiento preventivo</h4>
-          <p>Limpieza, actualización y calibración de hardware y software para evitar fallas.</p>
-        </div>
-        <div class="maint-item">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 12a9 9 0 1015-6.7M18 3v5h-5"/></svg></div>
-          <h4>Mantenimiento correctivo</h4>
-          <p>Reparación o reemplazo de componentes ante fallas ya detectadas en sitio.</p>
-        </div>
-        <div class="maint-item">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 2l8 4v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h4>Soporte en sitio</h4>
-          <p>Técnicos en campo con evidencia y checklist de cada visita de mantenimiento.</p>
-        </div>
-      </div>
-      <div class="maint-photos">
-        <figure class="rphoto"><img src="assets/img/mant-taller.jpg" alt="Técnico revisando varios equipos portátiles en el taller" loading="lazy"><figcaption>Revisión y mantenimiento de equipos</figcaption></figure>
-        <figure class="rphoto"><img src="assets/img/mant-correctivo.jpg" alt="Mantenimiento correctivo de una laptop abierta" loading="lazy"><figcaption>Mantenimiento correctivo</figcaption></figure>
-        <figure class="rphoto"><img src="assets/img/mant-instalacion.jpg" alt="Instalación y configuración de un equipo de cómputo" loading="lazy"><figcaption>Instalación y configuración de equipos</figcaption></figure>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Sección: Adaptabilidad y Alcance -->
-
-<section class="signage" id="signage">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Signage digital</span>
-      <h2>Pantallas que comunican por tu negocio, todo el día</h2>
-      <p>Menús digitales, pantallas verticales, tótems y videowalls para restaurantes, tiendas, oficinas y cadenas con varias sucursales. Nos encargamos de todo el proyecto, de principio a fin.</p>
-    </div>
-
-    <div class="sig-svcs reveal">
-      <div class="sig-svc"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 20h16M7 20V8l5-4 5 4v12"/><path d="M10 20v-5h4v5"/></svg><h3>Instalación</h3><p>Montaje de pantallas en pared, techo, columna o tótem, con soportes seguros y alineación en videowalls.</p></div>
-      <div class="sig-svc"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg><h3>Configuración</h3><p>Plataforma de gestión, reproductores, horarios, listas de contenido y actualización remota por sucursal.</p></div>
-      <div class="sig-svc"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 8h6v8H3zM15 8h6v8h-6z"/><path d="M9 12h6"/></svg><h3>Cableado</h3><p>Cableado de red, video y energía, ordenado y canalizado, para que el equipo quede limpio y confiable.</p></div>
-      <div class="sig-svc"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 13a8 8 0 0116 0v4a2 2 0 01-2 2h-1v-6h3M4 13v4a2 2 0 002 2h1v-6H4"/></svg><h3>Soporte</h3><p>Monitoreo, soporte remoto y visitas a sitio cuando algo falle o quieras cambiar pantallas y contenido.</p></div>
-    </div>
-
-    <div class="sig-gallery reveal" aria-label="Proyectos de signage instalados">
-      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-torre.jpg" data-cap="Tótem de 3 pantallas en restaurante" aria-label="Ampliar: Tótem de 3 pantallas en restaurante"><img src="assets/img/signage-torre.jpg" alt="Tótem de tres pantallas apagadas en un restaurante" loading="lazy"></button><figcaption>Tótem de 3 pantallas en restaurante</figcaption></figure>
-      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-instalacion.jpg" data-cap="Instalación de soporte para pantallas" aria-label="Ampliar: Instalación de soporte para pantallas"><img src="assets/img/signage-instalacion.jpg" alt="Técnico instalando el soporte de una pantalla en pared" loading="lazy"></button><figcaption>Instalación de soporte para pantallas</figcaption></figure>
-      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-colgante.jpg" data-cap="Pantalla vertical suspendida en tienda" aria-label="Ampliar: Pantalla vertical suspendida en tienda"><img src="assets/img/signage-colgante.jpg" alt="Pantalla vertical colgada del techo en una tienda" loading="lazy"></button><figcaption>Pantalla vertical suspendida en tienda</figcaption></figure>
-      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-videowall.jpg" data-cap="Videowall de 2×3 en recepción" aria-label="Ampliar: Videowall de 2×3 en recepción"><img src="assets/img/signage-videowall.jpg" alt="Videowall de seis pantallas en una pared" loading="lazy"></button><figcaption>Videowall de 2×3 en recepción</figcaption></figure>
-      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-tres.jpg" data-cap="Menú digital de 3 pantallas" aria-label="Ampliar: Menú digital de 3 pantallas"><img src="assets/img/signage-tres.jpg" alt="Tres pantallas suspendidas sobre una cocina" loading="lazy"></button><figcaption>Menú digital de 3 pantallas</figcaption></figure>
-      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-cinco.jpg" data-cap="Menú vertical de 5 pantallas" aria-label="Ampliar: Menú vertical de 5 pantallas"><img src="assets/img/signage-cinco.jpg" alt="Cinco pantallas verticales en una cafetería" loading="lazy"></button><figcaption>Menú vertical de 5 pantallas</figcaption></figure>
-      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-ocho.jpg" data-cap="8 pantallas verticales en mostrador" aria-label="Ampliar: 8 pantallas verticales en mostrador"><img src="assets/img/signage-ocho.jpg" alt="Ocho pantallas verticales sobre un mostrador" loading="lazy"></button><figcaption>8 pantallas verticales en mostrador</figcaption></figure>
-      <figure class="sig-photo"><button type="button" data-full="assets/img/signage-cuatro.jpg" data-cap="Menú digital de 4 pantallas" aria-label="Ampliar: Menú digital de 4 pantallas"><img src="assets/img/signage-cuatro.jpg" alt="Cuatro pantallas de menú sobre un mostrador" loading="lazy"></button><figcaption>Menú digital de 4 pantallas</figcaption></figure>
-    </div>
-
-    <div class="sig-actions">
-      <button class="btn open-contact-modal">Cotizar signage</button>
-      <a class="btn ghost" href="#servicios">Ver todos los servicios</a>
-    </div>
-  </div>
-</section>
-
-<dialog id="sigLightbox" class="sig-lightbox"><button type="button" class="sig-lb-close" aria-label="Cerrar">&times;</button><img alt=""><p></p></dialog>
-
-<section class="pos-sec" id="pos">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Sistema POS en la nube</span>
-      <h2>Tu punto de venta en la web, desde $99 al mes</h2>
-      <p>Para tiendas de autoservicio, restaurantes, abarrotes y comercios en general. Entras desde cualquier navegador, sin instalar nada en tu servidor.</p>
-    </div>
-
-    <div class="pos-demo reveal">
-      <div class="pos-shot">
-        <div class="pos-bar"><i></i><i></i><i></i><span>Sistema POS · vista real</span></div>
-        <a class="pos-img" id="posImgLink" href="assets/img/pos-venta.jpg" target="_blank" rel="noopener" title="Abrir imagen completa">
-          <img id="posImg" src="assets/img/pos-venta.jpg" alt="Pantalla de venta del sistema POS" width="1400" height="722">
-        </a>
-        <div class="pos-tabs" id="posTabs" role="tablist" aria-label="Pantallas del sistema">
-          <button type="button" role="tab" aria-selected="true" data-img="venta" data-alt="Pantalla de venta del sistema POS">Venta</button>
-          <button type="button" role="tab" aria-selected="false" data-img="caja" data-alt="Caja con fondo inicial, retiros y corte">Caja y corte</button>
-          <button type="button" role="tab" aria-selected="false" data-img="inventario" data-alt="Inventario con alertas de existencia">Inventario</button>
-          <button type="button" role="tab" aria-selected="false" data-img="producto" data-alt="Alta de productos y servicios">Productos</button>
-          <button type="button" role="tab" aria-selected="false" data-img="ticket" data-alt="Diseño del ticket y envío por correo">Ticket</button>
-          <button type="button" role="tab" aria-selected="false" data-img="respaldos" data-alt="Respaldos diarios de la base de datos">Respaldos</button>
-        </div>
-      </div>
-
-      <aside class="pos-price">
-        <span class="pos-price-tag">Mensualidad</span>
-        <div class="pos-amount"><b>$99.00</b><span>al mes</span></div>
-        <ul>
-          <li>Sistema en la web: entras desde cualquier equipo</li>
-          <li>Respaldos automáticos diarios en el servidor</li>
-          <li>Importación y exportación de inventario</li>
-          <li>Tickets de compra enviados por correo al cliente</li>
-          <li>Administrador y hasta 2 usuarios estándar</li>
-          <li>Configuración inicial incluida</li>
-        </ul>
-        <button class="btn open-contact-modal">Quiero mi sistema POS</button>
-      </aside>
-    </div>
-
-    <div class="pos-feats reveal">
-      <div class="pos-feat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="7" width="18" height="12" rx="1"/><path d="M7 7V5a2 2 0 012-2h6a2 2 0 012 2v2"/></svg><h3>Venta rápida</h3><p>Escanea el código de barras o busca por nombre. Los más vendidos quedan a un toque.</p></div>
-      <div class="pos-feat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 8l9-5 9 5-9 5-9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg><h3>Inventario claro</h3><p>Existencias en tiempo real, avisos de agotado y poco stock, y alta de piezas en segundos.</p></div>
-      <div class="pos-feat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><h3>Caja y cortes</h3><p>Fondo inicial, entradas y retiros de efectivo, y corte por turno con el total esperado.</p></div>
-      <div class="pos-feat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 7l9 6 9-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg><h3>Ticket por correo</h3><p>Configuramos el envío del ticket al correo del cliente y el diseño del comprobante.</p></div>
-      <div class="pos-feat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M6 18a4 4 0 01-1-7.9A5 5 0 0114.9 8H15a4.5 4.5 0 010 9H6z"/><path d="M12 12v5M9.5 14.5L12 12l2.5 2.5"/></svg><h3>Respaldos diarios</h3><p>El servidor respalda tu base de datos todos los días y puedes revisar la lista en el sistema.</p></div>
-      <div class="pos-feat"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 3v12M8 11l4 4 4-4"/><path d="M4 19h16"/></svg><h3>Importar y exportar</h3><p>Carga tu inventario desde una hoja de cálculo y descarga tus datos cuando los necesites.</p></div>
-    </div>
-
-    <div class="pos-ideal2 reveal">
-      <h3>Ideal para</h3>
-      <ul>
-        <li>Tiendas de autoservicio y abarrotes</li>
-        <li>Restaurantes y cafeterías</li>
-        <li>Papelerías y tiendas de tecnología</li>
-        <li>Comercios y negocios locales</li>
-      </ul>
-      <p>Nos encargamos de la instalación, configuración, capacitación y soporte técnico.</p>
-    </div>
-  </div>
-</section>
-
 <section class="shop-teaser" id="tienda">
   <div class="wrap">
     <div class="shop-teaser-in reveal">
@@ -458,49 +203,6 @@
     </div>
   </div>
 </section>
-
-<section class="scale-section" id="alcance">
-  <div class="wrap">
-    <div class="section-head reveal" style="max-width: 720px;">
-      <span class="eyebrow">Flexibilidad de Alcance</span>
-      <h2 style="color: #fff;">Soluciones tecnológicas a la medida de tu dimensión</h2>
-      <p>No limitamos nuestra atención a corporativos o franquicias. Ofrecemos el mismo estándar técnico y compromiso profesional a PyMEs y negocios locales que buscan modernizar y proteger su infraestructura.</p>
-    </div>
-
-    <div class="scale-grid reveal">
-      <div class="scale-card">
-        <div>
-          <span class="tag">Atención Local y PyMEs</span>
-          <h3>Comercios y Negocios Locales</h3>
-          <p>Diseñado para tianguis organizados, locales comerciales, boutiques, cafeterías y negocios únicos que necesitan estabilidad tecnológica sin pagar costos corporativos excesivos.</p>
-          <ul class="highlights">
-            <li>Implementación de Punto de Venta (POS) y cobros</li>
-            <li>Configuración de cámaras de seguridad y WiFi local</li>
-            <li>Mantenimiento preventivo y correctivo de cómputo</li>
-            <li>Atención directa y acompañamiento personalizado</li>
-          </ul>
-        </div>
-        <button class="btn open-contact-modal" style="width: fit-content;">Impulsar mi negocio</button>
-      </div>
-
-      <div class="scale-card">
-        <div>
-          <span class="tag">Proyectos Multisucursal</span>
-          <h3>Empresas, Cadenas y Franquicias</h3>
-          <p>Coordinación centralizada con despliegue en campo a nivel nacional. Capaz de sincronizar y validar decenas o cientos de sucursales con documentación y tableros en tiempo real.</p>
-          <ul class="highlights">
-            <li>Cableado estructurado y despliegue masivo</li>
-            <li>Imagen corporativa en equipos y software propio</li>
-            <li>Soporte continuo de 1er y 2do nivel multisucursal</li>
-            <li>Reportes consolidados por proyecto</li>
-          </ul>
-        </div>
-        <button class="btn ghost open-contact-modal" style="width: fit-content;">Cotizar proyecto grande</button>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="sectors" id="sectores">
   <div class="wrap">
     <div class="section-head reveal">
@@ -508,55 +210,13 @@
       <h2>Soluciones para cada tipo de negocio</h2>
     </div>
     <div class="sectors-grid reveal">
-      <div class="sector"><img src="assets/img/signage-tres.jpg" alt="" loading="lazy"><div><h3>Restaurantes y comida rápida</h3><p>Menús digitales, punto de venta y red para cocina y mostrador.</p></div></div>
-      <div class="sector"><img src="assets/img/signage-colgante.jpg" alt="" loading="lazy"><div><h3>Autoservicio y tiendas</h3><p>Pantallas de promociones, POS con inventario y cámaras de seguridad.</p></div></div>
-      <div class="sector"><img src="assets/img/signage-videowall.jpg" alt="" loading="lazy"><div><h3>Oficinas y corporativos</h3><p>Videowalls, salas de juntas, redes y soporte para tus equipos.</p></div></div>
-      <div class="sector"><img src="assets/img/signage-cinco.jpg" alt="" loading="lazy"><div><h3>Cafeterías y comercios locales</h3><p>Soluciones sencillas, bien instaladas y con soporte cercano.</p></div></div>
+      <div class="sector"><img decoding="async" src="assets/img/signage-tres.webp" alt="" loading="lazy"><div><h3>Restaurantes y comida rápida</h3><p>Menús digitales, punto de venta y red para cocina y mostrador.</p></div></div>
+      <div class="sector"><img decoding="async" src="assets/img/signage-colgante.webp" alt="" loading="lazy"><div><h3>Autoservicio y tiendas</h3><p>Pantallas de promociones, POS con inventario y cámaras de seguridad.</p></div></div>
+      <div class="sector"><img decoding="async" src="assets/img/signage-videowall.webp" alt="" loading="lazy"><div><h3>Oficinas y corporativos</h3><p>Videowalls, salas de juntas, redes y soporte para tus equipos.</p></div></div>
+      <div class="sector"><img decoding="async" src="assets/img/signage-cinco.webp" alt="" loading="lazy"><div><h3>Cafeterías y comercios locales</h3><p>Soluciones sencillas, bien instaladas y con soporte cercano.</p></div></div>
     </div>
   </div>
 </section>
-
-<section id="elegirnos">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">¿Por qué elegirnos?</span>
-      <h2 style="color:#fff;">Ventajas para proyectos de cualquier escala</h2>
-    </div>
-    <div class="why-grid reveal">
-      <div class="why-card">
-        <span class="num">/ 01</span>
-        <h3>Cobertura Nacional y Local</h3>
-        <p>Atención presencial y remota tanto en sucursales locales como en múltiples ciudades.</p>
-      </div>
-      <div class="why-card">
-        <span class="num">/ 02</span>
-        <h3>Equipo Técnico Experimentado</h3>
-        <p>Más de 5 años de experiencia en campo con equipos, redes y soluciones integrales.</p>
-      </div>
-      <div class="why-card">
-        <span class="num">/ 03</span>
-        <h3>Capacidad de Desarrollo</h3>
-        <p>No solo soporte: también construimos las herramientas y software que necesitas.</p>
-      </div>
-      <div class="why-card">
-        <span class="num">/ 04</span>
-        <h3>Evidencia y Reportes</h3>
-        <p>Documentación y checklist transparente en cada servicio atendido.</p>
-      </div>
-      <div class="why-card">
-        <span class="num">/ 05</span>
-        <h3>Continuidad Post-Instalación</h3>
-        <p>Soporte continuo de 1er y 2do nivel para que tu operación nunca se detenga.</p>
-      </div>
-      <div class="why-card">
-        <span class="num">/ 06</span>
-        <h3>Flexibilidad Operativa</h3>
-        <p>Nos adaptamos a las necesidades de un comercio individual, una PyME o una red corporativa.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="faq" id="faq">
   <div class="wrap faq-grid">
     <div class="reveal">
@@ -576,9 +236,6 @@
     </div>
   </div>
 </section>
-
-
-<!-- Footer Ampliado -->
 <section class="cta-band">
   <div class="wrap">
     <div class="cta-in reveal">
@@ -619,26 +276,25 @@
       <div class="footer-col">
         <h4>Navegación</h4>
         <ul>
-          <li><a href="#nosotros">Quiénes somos</a></li>
-          <li><a href="#proceso">Nuestro Proceso</a></li>
-          <li><a href="#tablero">Tablero Multisucursal</a></li>
-          <li><a href="#servicios">Servicios TI</a></li>
-          <li><a href="#pos">Sistemas Punto de Venta</a></li>
-          <li><a href="#signage">Signage Digital</a></li>
-          <li><a href="tienda.html">Tienda de Tecnología</a></li>
-          <li><a href="#alcance">Alcance y Escala</a></li>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="signage.html">Signage digital</a></li>
+          <li><a href="pos.html">Sistema POS</a></li>
+          <li><a href="tienda.html">Tienda de tecnología</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
         <h4>Servicios</h4>
         <ul>
-          <li><a href="#servicios">Infraestructura y Redes</a></li>
-          <li><a href="#servicios">Cableado Estructurado</a></li>
-          <li><a href="#servicios">Desarrollo de Software</a></li>
-          <li><a href="#servicios">Cámaras de Seguridad</a></li>
-          <li><a href="#signage">Signage Digital</a></li>
-          <li><a href="#servicios">Mesa de Ayuda y Soporte</a></li>
+          <li><a href="servicios.html">Infraestructura y redes</a></li>
+          <li><a href="servicios.html#redes">Cableado estructurado</a></li>
+          <li><a href="servicios.html">Desarrollo de software</a></li>
+          <li><a href="servicios.html">Cámaras de seguridad</a></li>
+          <li><a href="signage.html">Signage digital</a></li>
+          <li><a href="servicios.html#mantenimiento">Mantenimiento y soporte</a></li>
         </ul>
       </div>
 
@@ -652,7 +308,7 @@
     </div>
 
     <div class="foot-bottom">
-      <span>&copy; Grupo Conecta Sistemas TI. Todos los derechos reservados.</span>
+      <span>&copy; Grupo Conecta Sistemas TI. Todos los derechos reservados. <a class="foot-legal" href="privacidad.html">Aviso de privacidad</a> · <a class="foot-legal" href="terminos.html">Términos de la tienda</a></span>
       <div class="social-links">
         <a href="https://www.linkedin.com/company/grupo-conecta-sistemas-ti" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 110-4.13 2.07 2.07 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>

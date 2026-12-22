@@ -248,7 +248,7 @@
         el('label', null, 'Estado', F.estado),
         inp('referencias', 'Referencias de entrega (opcional)', { maxlength: '160', placeholder: 'Entre calles, color de portón…' }, 'full'),
         el('div', { class: 'hp', 'aria-hidden': 'true' }, el('label', null, 'No llenar', F.sitio)),
-        el('label', { class: 'shop-check full' }, F.aviso, 'Acepto que Grupo Conecta Sistemas TI use estos datos únicamente para procesar mi pedido, contactarme y enviarlo. No se comparten con terceros, salvo la paquetería que entrega mi paquete.'),
+        el('label', { class: 'shop-check full' }, F.aviso, 'Acepto que Grupo Conecta Sistemas TI use estos datos únicamente para procesar mi pedido, contactarme y enviarlo. No se comparten con terceros, salvo la paquetería que entrega mi paquete. ', el('a', { href: 'privacidad.html', target: '_blank', rel: 'noopener', text: 'Ver aviso de privacidad' }), ' y ', el('a', { href: 'terminos.html', target: '_blank', rel: 'noopener', text: 'términos de la tienda' }), '.'),
         el('div', { class: 'full' }, err, el('div', { class: 'shop-actions' }, enviar, el('button', { class: 'shop-btn2', type: 'button', text: 'Volver al carrito', onclick: openCart }))));
       form.addEventListener('submit', function (e) {
         e.preventDefault(); err.hidden = true;

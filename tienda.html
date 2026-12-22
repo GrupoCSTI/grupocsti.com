@@ -6,6 +6,17 @@
 <title>Tienda — Grupo Conecta Sistemas TI</title>
 <meta name="description" content="Tienda de equipo y accesorios de tecnologías de la información: redes, cámaras, cómputo y energía.">
 
+<link rel="canonical" href="https://grupocsti.com/tienda.html">
+<meta name="theme-color" content="#081428">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Grupo Conecta Sistemas TI">
+<meta property="og:title" content="Tienda — Grupo Conecta Sistemas TI">
+<meta property="og:description" content="Tienda de equipo y accesorios de tecnologías de la información: redes, cámaras, cómputo y energía.">
+<meta property="og:url" content="https://grupocsti.com/tienda.html">
+<meta property="og:image" content="https://grupocsti.com/assets/img/signage-cuatro.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
 <!-- Favicon con tu logo vectorizado para la pestaña del navegador -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'><circle cx='20' cy='20' r='4.5' fill='%2335E0CF'/><circle cx='20' cy='6' r='3' fill='%23ffffff'/><circle cx='32' cy='13' r='3' fill='%23ffffff'/><circle cx='32' cy='27' r='3' fill='%23ffffff'/><circle cx='20' cy='34' r='3' fill='%23ffffff'/><circle cx='8' cy='27' r='3' fill='%23ffffff'/><circle cx='8' cy='13' r='3' fill='%23ffffff'/><g stroke='%2335E0CF' stroke-width='1.4' opacity='0.7'><line x1='20' y1='20' x2='20' y2='6'/><line x1='20' y1='20' x2='32' y2='13'/><line x1='20' y1='20' x2='32' y2='27'/><line x1='20' y1='20' x2='20' y2='34'/><line x1='20' y1='20' x2='8' y2='27'/><line x1='20' y1='20' x2='8' y2='13'/></g></svg>">
 
@@ -21,7 +32,7 @@
 
 <header>
   <div class="wrap">
-    <div class="brand">
+    <a class="brand" href="index.html" aria-label="Grupo Conecta Sistemas TI, inicio">
       <svg class="mark" viewBox="0 0 40 40" fill="none">
         <circle cx="20" cy="20" r="4.5" fill="#35E0CF"/>
         <circle cx="20" cy="6" r="3" fill="#fff"/>
@@ -40,19 +51,28 @@
         </g>
       </svg>
       <strong>GRUPO CONECTA&nbsp;SISTEMAS&nbsp;TI</strong>
-    </div>
+    </a>
     <nav id="siteNav">
-      <a href="index.html#nosotros" data-nav>Quiénes somos</a>
-      <a href="index.html#proceso" data-nav>Proceso</a>
-      <a href="index.html#servicios" data-nav>Servicios</a>
-      <a href="index.html#signage">Signage</a>
-      <a href="index.html#pos">Sistema POS</a>
+      <a href="nosotros.html">Nosotros</a>
+      <div class="nav-dd">
+        <a href="servicios.html" class="nav-dd-t" aria-haspopup="true">Servicios</a>
+        <div class="nav-dd-menu">
+          <a href="servicios.html">Infraestructura y software</a>
+          <a href="servicios.html#redes">Redes y soporte</a>
+          <a href="servicios.html#mantenimiento">Mantenimiento preventivo y correctivo</a>
+        </div>
+      </div>
+      <a href="signage.html">Signage</a>
+      <a href="pos.html">Sistema POS</a>
       <a href="tienda.html" class="active" aria-current="page">Tienda</a>
-      <button class="btn nav-cta open-contact-modal">Contactar</button>
+      <a href="contacto.html">Contacto</a>
+      <button class="btn nav-cta open-contact-modal">Cotizar</button>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
   </div>
 </header>
+
+
 
 <section class="shop-page-hero">
   <div class="wrap">
@@ -93,6 +113,8 @@
   <div class="shop-dlg-body" id="shopDlgBody"></div>
 </dialog>
 
+
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
@@ -123,25 +145,25 @@
       <div class="footer-col">
         <h4>Navegación</h4>
         <ul>
-          <li><a href="index.html#nosotros">Quiénes somos</a></li>
-          <li><a href="index.html#proceso">Nuestro Proceso</a></li>
-          <li><a href="index.html#tablero">Tablero Multisucursal</a></li>
-          <li><a href="index.html#servicios">Servicios TI</a></li>
-          <li><a href="index.html#pos">Sistemas Punto de Venta</a></li>
-          <li><a href="index.html#signage">Signage Digital</a></li>
-          <li><a href="tienda.html">Tienda de Tecnología</a></li>
-          <li><a href="index.html#alcance">Alcance y Escala</a></li>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="signage.html">Signage digital</a></li>
+          <li><a href="pos.html">Sistema POS</a></li>
+          <li><a href="tienda.html">Tienda de tecnología</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
         <h4>Servicios</h4>
         <ul>
-          <li><a href="index.html#servicios">Infraestructura y Redes</a></li>
-          <li><a href="index.html#servicios">Cableado Estructurado</a></li>
-          <li><a href="index.html#servicios">Desarrollo de Software</a></li>
-          <li><a href="index.html#servicios">Cámaras de Seguridad</a></li>
-          <li><a href="index.html#servicios">Mesa de Ayuda y Soporte</a></li>
+          <li><a href="servicios.html">Infraestructura y redes</a></li>
+          <li><a href="servicios.html#redes">Cableado estructurado</a></li>
+          <li><a href="servicios.html">Desarrollo de software</a></li>
+          <li><a href="servicios.html">Cámaras de seguridad</a></li>
+          <li><a href="signage.html">Signage digital</a></li>
+          <li><a href="servicios.html#mantenimiento">Mantenimiento y soporte</a></li>
         </ul>
       </div>
 
@@ -155,7 +177,7 @@
     </div>
 
     <div class="foot-bottom">
-      <span>&copy; Grupo Conecta Sistemas TI. Todos los derechos reservados.</span>
+      <span>&copy; Grupo Conecta Sistemas TI. Todos los derechos reservados. <a class="foot-legal" href="privacidad.html">Aviso de privacidad</a> · <a class="foot-legal" href="terminos.html">Términos de la tienda</a></span>
       <div class="social-links">
         <a href="https://www.linkedin.com/company/grupo-conecta-sistemas-ti" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 110-4.13 2.07 2.07 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
@@ -167,6 +189,8 @@
     </div>
   </div>
 </footer>
+
+
 
 <!-- Modal emergente de contacto con submodal de correos -->
 <div class="modal-overlay" id="contactModal" aria-hidden="true">

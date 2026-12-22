@@ -644,7 +644,7 @@ if(board){
   tabs.addEventListener('click', function(e){
     var b = e.target.closest('button[data-img]'); if (!b) return;
     tabs.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
-    var src = 'assets/img/pos-' + b.dataset.img + '.jpg';
+    var src = 'assets/img/pos-' + b.dataset.img + '.webp';
     img.src = src; img.alt = b.dataset.alt || ''; if (link) link.href = src;
   });
 })();
